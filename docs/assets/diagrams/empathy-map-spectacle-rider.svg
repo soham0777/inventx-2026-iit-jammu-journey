@@ -13,9 +13,10 @@
 
   <!-- Center persona pill -->
   <circle cx="550" cy="335" r="64" fill="#14213d" stroke="#faf7f2" stroke-width="5"/>
-  <text x="550" y="320" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="bold" fill="#ffffff">RIDER PERSONA</text>
-  <text x="550" y="339" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#e2e8f0">58.8% Daily Riders</text>
-  <text x="550" y="356" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#fbbf24">N = 114 Surveyed</text>
+  <text x="550" y="314" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="bold" fill="#ffffff">RIDER</text>
+  <text x="550" y="329" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="bold" fill="#ffffff">PERSONA</text>
+  <text x="550" y="348" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#e2e8f0">58.8% Daily Riders</text>
+  <text x="550" y="364" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#fbbf24">N = 114 Surveyed</text>
 
   <!-- Quadrant Headers & Content -->
   <text x="64" y="124" font-family="system-ui, sans-serif" font-size="14.5" font-weight="bold" fill="#0369a1">SAYS (Reported Problems in Survey)</text>
