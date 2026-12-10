@@ -488,4 +488,220 @@
       });
     });
   }
+
+  // ============================================================================
+  // 4. INTERACTIVE 3D .STL & ZOO KCL CAD MESH TURNTABLE (ZERO EXTERNAL LIBS)
+  // ============================================================================
+  const cadCanvas = document.getElementById("cad-3d-canvas");
+  if (cadCanvas && cadCanvas.getContext && window.INVENTX_CAD_MESHES) {
+    const cctx = cadCanvas.getContext("2d");
+    const catalog = window.INVENTX_CAD_MESHES;
+    const partBtns = document.querySelectorAll("[data-cad-part]");
+    const spinChk = document.getElementById("cad-autospin");
+    const wireChk = document.getElementById("cad-wireframe");
+    const resetBtn = document.getElementById("cad-reset-view");
+    const outTitle = document.getElementById("cad-out-title");
+    const outBbox = document.getElementById("cad-out-bbox");
+    const outOrig = document.getElementById("cad-out-orig");
+    const outMeta = document.getElementById("cad-out-meta");
+
+    const view = {
+      key: "kcl_bracket",
+      yaw: 0.62,
+      pitch: 0.42,
+      dragging: false,
+      lastX: 0,
+      lastY: 0,
+    };
+
+    function hexToRgb(hex) {
+      const h = (hex || "#0f766e").replace("#", "");
+      return [
+        parseInt(h.substring(0, 2), 16) || 15,
+        parseInt(h.substring(2, 4), 16) || 118,
+        parseInt(h.substring(4, 6), 16) || 110,
+      ];
+    }
+
+    function updateCadReadout() {
+      const item = catalog[view.key];
+      if (!item) return;
+      if (outTitle) outTitle.textContent = item.title;
+      if (outBbox) outBbox.textContent = item.bbox_mm.map((v) => v.toFixed(1)).join(" × ") + " mm";
+      if (outOrig) outOrig.textContent = item.orig_triangles.toLocaleString() + " tris (" + item.web_triangles + " web)";
+      if (outMeta) outMeta.textContent = item.meta;
+    }
+
+    partBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const k = btn.getAttribute("data-cad-part");
+        if (!catalog[k]) return;
+        view.key = k;
+        view.yaw = 0.62;
+        view.pitch = 0.42;
+        partBtns.forEach((b) => {
+          b.classList.toggle("is-active", b === btn);
+          b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+        });
+        updateCadReadout();
+        drawCadFrame();
+      });
+    });
+
+    if (resetBtn) {
+      resetBtn.addEventListener("click", () => {
+        view.yaw = 0.62;
+        view.pitch = 0.42;
+        drawCadFrame();
+      });
+    }
+
+    function onPointerDown(x, y) {
+      view.dragging = true;
+      view.lastX = x;
+      view.lastY = y;
+    }
+
+    function onPointerMove(x, y) {
+      if (!view.dragging) return;
+      const dx = x - view.lastX;
+      const dy = y - view.lastY;
+      view.lastX = x;
+      view.lastY = y;
+      view.yaw += dx * 0.011;
+      view.pitch = Math.max(-1.35, Math.min(1.35, view.pitch + dy * 0.011));
+      if (!spinChk || !spinChk.checked) drawCadFrame();
+    }
+
+    cadCanvas.addEventListener("mousedown", (e) => onPointerDown(e.clientX, e.clientY));
+    window.addEventListener("mousemove", (e) => onPointerMove(e.clientX, e.clientY));
+    window.addEventListener("mouseup", () => { view.dragging = false; });
+
+    cadCanvas.addEventListener("touchstart", (e) => {
+      if (e.touches.length === 1) onPointerDown(e.touches[0].clientX, e.touches[0].clientY);
+    }, { passive: true });
+    cadCanvas.addEventListener("touchmove", (e) => {
+      if (e.touches.length === 1) onPointerMove(e.touches[0].clientX, e.touches[0].clientY);
+    }, { passive: true });
+    cadCanvas.addEventListener("touchend", () => { view.dragging = false; });
+
+    if (wireChk) wireChk.addEventListener("change", drawCadFrame);
+
+    function drawCadFrame() {
+      const item = catalog[view.key];
+      if (!item) return;
+
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const cssW = cadCanvas.clientWidth || 720;
+      const cssH = Math.max(295, Math.round(cssW * 0.45));
+      if (cadCanvas.width !== Math.round(cssW * dpr) || cadCanvas.height !== Math.round(cssH * dpr)) {
+        cadCanvas.width = Math.round(cssW * dpr);
+        cadCanvas.height = Math.round(cssH * dpr);
+      }
+      cctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      // Slate engineering blueprint backdrop + subtle grid
+      cctx.fillStyle = "#0f172a";
+      cctx.fillRect(0, 0, cssW, cssH);
+      cctx.strokeStyle = "rgba(51, 65, 85, 0.45)";
+      cctx.lineWidth = 0.8;
+      for (let gx = 32; gx < cssW; gx += 32) {
+        cctx.beginPath(); cctx.moveTo(gx, 0); cctx.lineTo(gx, cssH); cctx.stroke();
+      }
+      for (let gy = 32; gy < cssH; gy += 32) {
+        cctx.beginPath(); cctx.moveTo(0, gy); cctx.lineTo(cssW, gy); cctx.stroke();
+      }
+
+      const cy = Math.cos(view.yaw), sy = Math.sin(view.yaw);
+      const cp = Math.cos(view.pitch), sp = Math.sin(view.pitch);
+      const scale = Math.min(cssW, cssH) * 0.36;
+      const cx = cssW * 0.5;
+      const czCenter = cssH * 0.52;
+
+      function rotProj(x, y, z) {
+        // Rotate around vertical Z/Y to give natural CAD turntable orbit
+        const rx = x * cy - y * sy;
+        const ry = x * sy + y * cy;
+        const rz = z;
+        const ry2 = ry * cp - rz * sp;
+        const rz2 = ry * sp + rz * cp;
+        const persp = 3.6 / (3.6 + ry2 * 0.55);
+        return [cx + rx * scale * persp, czCenter - rz2 * scale * persp, ry2, rx, ry2, rz2];
+      }
+
+      const flat = item.tris;
+      const faces = [];
+      const [baseR, baseG, baseB] = hexToRgb(item.color);
+      const wireOnly = Boolean(wireChk && wireChk.checked);
+
+      for (let i = 0; i < flat.length; i += 9) {
+        const p0 = rotProj(flat[i], flat[i + 1], flat[i + 2]);
+        const p1 = rotProj(flat[i + 3], flat[i + 4], flat[i + 5]);
+        const p2 = rotProj(flat[i + 6], flat[i + 7], flat[i + 8]);
+
+        // 3D rotated normal for directional key + ambient lighting
+        const ux = p1[3] - p0[3], uy = p1[4] - p0[4], uz = p1[5] - p0[5];
+        const vx = p2[3] - p0[3], vy = p2[4] - p0[4], vz = p2[5] - p0[5];
+        let nx = uy * vz - uz * vy;
+        let ny = uz * vx - ux * vz;
+        let nz = ux * vy - uy * vx;
+        const nLen = Math.hypot(nx, ny, nz) || 1.0;
+        nx /= nLen; ny /= nLen; nz /= nLen;
+
+        // Two-sided illumination so STL triangles with mixed winding stay crisp
+        const dotKey = Math.abs(nx * 0.45 - ny * 0.65 + nz * 0.61);
+        const shade = 0.34 + 0.66 * dotKey;
+        const depth = (p0[2] + p1[2] + p2[2]) / 3.0;
+        faces.push({ p0, p1, p2, depth, shade });
+      }
+
+      // Painter's algorithm: draw farthest faces first (largest depth ry2)
+      faces.sort((a, b) => b.depth - a.depth);
+
+      for (let f = 0; f < faces.length; f++) {
+        const fc = faces[f];
+        cctx.beginPath();
+        cctx.moveTo(fc.p0[0], fc.p0[1]);
+        cctx.lineTo(fc.p1[0], fc.p1[1]);
+        cctx.lineTo(fc.p2[0], fc.p2[1]);
+        cctx.closePath();
+
+        if (wireOnly) {
+          cctx.strokeStyle = "rgba(110, 231, 183, 0.72)";
+          cctx.lineWidth = 0.85;
+          cctx.stroke();
+        } else {
+          const r = Math.min(255, Math.round(baseR * fc.shade + 24));
+          const g = Math.min(255, Math.round(baseG * fc.shade + 32));
+          const b = Math.min(255, Math.round(baseB * fc.shade + 38));
+          cctx.fillStyle = `rgb(${r},${g},${b})`;
+          cctx.fill();
+          cctx.strokeStyle = "rgba(226, 232, 240, 0.22)";
+          cctx.lineWidth = 0.55;
+          cctx.stroke();
+        }
+      }
+
+      // Subtle HUD caption inside blueprint canvas
+      cctx.fillStyle = "#fbbf24";
+      cctx.font = "700 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace";
+      cctx.fillText("LIVE 3D MESH PROJECTION · DRAG TO ORBIT", 14, 22);
+      cctx.fillStyle = "#94a3b8";
+      cctx.font = "11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace";
+      cctx.fillText(item.title, 14, cssH - 14);
+    }
+
+    function tickCad() {
+      if (spinChk && spinChk.checked && !view.dragging) {
+        view.yaw += 0.009;
+        drawCadFrame();
+      }
+      window.requestAnimationFrame(tickCad);
+    }
+
+    window.addEventListener("resize", drawCadFrame);
+    updateCadReadout();
+    drawCadFrame();
+    window.requestAnimationFrame(tickCad);
+  }
 })();

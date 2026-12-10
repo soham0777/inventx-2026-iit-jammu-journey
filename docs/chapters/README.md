@@ -1,0 +1,16 @@
+# Eight-Chapter Illustrated Engineering Documentary (`docs/chapters/`)
+
+Chronological reconstruction of **Team 10's six-week residential invention sprint at IIT Jammu (`29 May – 10 July 2026`)**, grounded strictly in primary correspondence, timestamped CAD/STL artifacts, clinical ophthalmology notes, evaluation transcripts, and field photography.
+
+| Chapter | Title & Chronological Window | Key Documentary & Technical Evidence |
+|---|---|---|
+| **Chapter 01** | [`01-before-inventx-selection-and-mindset.md`](./01-before-inventx-selection-and-mindset.md)<br>*Jan – 28 May 2026* | Rejection-to-selection arc (`InventX Selection` `18 May`), Sanjivani University HOD approval (`25 May`), pre-departure preparation. |
+| **Chapter 02** | [`02-arrival-orientation-and-team-formation.md`](./02-arrival-orientation-and-team-formation.md)<br>*29 May – 04 Jun 2026 (Week 1)* | Arrival at Jagti Nagrota campus, **4 Orientation-Day `.stl` rapid prints (`30 May, 12:44–13:36 IST`)**, resolving **Team Number 10** (`Gurneet Kaur`, `Kushal Singh`, `Soham Prabhakar Kadu`). |
+| **Chapter 03** | [`03-empathize-survey-and-problem-discovery.md`](./03-empathize-survey-and-problem-discovery.md)<br>*01 – 12 Jun 2026 (Weeks 1–2)* | Human-centred **EMPATHIZE** phase, Ishikawa fishbone root-cause analysis, `9×9` (`81-cell`) Lotus Blossom, primary rider survey (`N = 114`; `66.7%` unsafe compromises). |
+| **Chapter 04** | [`04-research-optics-modeling-and-prior-art.md`](./04-research-optics-modeling-and-prior-art.md)<br>*08 – 22 Jun 2026 (Weeks 2–3)* | Synthesis of `17` patents & `7` clinical/CFD studies, `Pinlock` `180–240 mm` geometry audit, SLA Clear resin inquiry (`15 Jun`), Jammu Ophthalmology trial-frame visit (`20 Jun`), `2 AM` university ERP balancing act. |
+| **Chapter 05** | [`05-week4-critique-and-the-engineering-pivot.md`](./05-week4-critique-and-the-engineering-pivot.md)<br>*24 Jun 2026 (Week 4 Turning Point)* | Unvarnished autopsy of the 26-minute Week 4 Jury Review (`10` timestamped grades from `F` on vertex distance & IPD to `B+` on safety motivation) that triggered the hardware & optical pivot. |
+| **Chapter 06** | [`06-prototyping-iterations-and-testing.md`](./06-prototyping-iterations-and-testing.md)<br>*25 Jun – 09 Jul 2026 (Weeks 4–6)* | Evolution from Gen-1 rigid insert $\to$ Gen-2 flip-down pivot $\to$ **Gen-3 modular brow rail**, 5 Python Gullstrand simulators, Zoo KCL cantilever CAD, and `09 July` dusk motorcycle road tests. |
+| **Chapter 07** | [`07-mentors-evaluations-and-campus-life.md`](./07-mentors-evaluations-and-campus-life.md)<br>*May – Jul 2026 (Across 6 Weeks)* | Socratic mentorship, Shadow Faculty pedagogy observations (`04 Jul`), and cohort bonding in the Himalayas (**Sanasar `13 Jun`** & **Devi Pind Trek `27 Jun`**). |
+| **Chapter 08** | [`08-finale-patents-and-reflections.md`](./08-finale-patents-and-reflections.md)<br>*10 Jul – 20 Sep 2026 (Finale & Beyond)* | `10 July` Finale Showcase (`25-slide` deck + live optical rig), public recognition of IIT Jammu's Top-3 Winning Teams (`Teams 1, 2, 7`), and filing Indian Provisional Patent **`202611112743`** (`20 Sep 2026`). |
+
+*Read as a single illustrated web documentary*: [`documentary.html`](https://soham0777.github.io/inventx-2026-iit-jammu-journey/documentary.html)

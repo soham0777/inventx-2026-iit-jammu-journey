@@ -4,7 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Live Optical Ray-Tracer &amp; Engineering Case Study | InventX 2026</title>
-  <meta name="description" content="Interactive HTML5 Canvas Gullstrand ABCD ray-tracing optical simulator, Prentice's Rule IPD prism calculator, 3-generation hardware genealogy, and 17-patent engineering case study (Team 10, IIT Jammu).">
+  <meta name="description" content="Interactive HTML5 Canvas Gullstrand ABCD ray-tracing optical simulator, 3D STL and Zoo KCL CAD mesh turntable, Prentice's Rule IPD calculator, and 17-patent engineering case study (Team 10, IIT Jammu).">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="InventX 2026 — IIT Jammu Open Archive">
+  <meta property="og:title" content="Live Gullstrand Optical Ray-Tracer &amp; 3D CAD Lab | InventX 2026">
+  <meta property="og:description" content="Interactive paraxial ray-matrix workbench, 3D archived STL &amp; Zoo KCL turntable, N=114 rider data, and 2027 homologation validation roadmap.">
+  <meta property="og:url" content="https://soham0777.github.io/inventx-2026-iit-jammu-journey/case-study.html">
+  <meta property="og:image" content="https://soham0777.github.io/inventx-2026-iit-jammu-journey/assets/charts/social-preview-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://soham0777.github.io/inventx-2026-iit-jammu-journey/assets/charts/social-preview-card.png">
   <link rel="stylesheet" href="./styles/editorial.css">
 </head>
 <body>
@@ -38,9 +46,10 @@
         <li><a href="#gullstrand-lab">1. Live Canvas Ray-Tracer</a></li>
         <li><a href="#empathy-data">2. Problem Triad &amp; N=114 Data</a></li>
         <li><a href="#genealogy">3. 3-Gen Hardware Genealogy</a></li>
-        <li><a href="#prior-art">4. Pinlock &amp; 17-Patent Limits</a></li>
-        <li><a href="#ipd-prentice">5. IPD &amp; Prentice's Rule</a></li>
-        <li><a href="#materials">6. Materials &amp; Open Code</a></li>
+        <li><a href="#cad-turntable">4. Live 3D STL &amp; KCL Lab</a></li>
+        <li><a href="#prior-art">5. Pinlock &amp; 17-Patent Limits</a></li>
+        <li><a href="#ipd-prentice">6. IPD &amp; Prentice's Rule</a></li>
+        <li><a href="#materials">7. Materials &amp; 2027 Roadmap</a></li>
       </ul>
     </aside>
 
@@ -120,7 +129,7 @@
 
         <figure class="figure-frame">
           <img src="./assets/charts/vertex-distance-power-shift.png" alt="Compensated helmet lens power curve and uncompensated diopter error across -1 D to -10 D myopia" loading="lazy">
-          <figcaption class="figure-caption">Static reproducibility plot exported via <code>src/optical-simulators/export_publication_plots.py</code> and verified by 6 automated unit tests in <code>test_optics_physics.py</code>.</figcaption>
+          <figcaption class="figure-caption">Static reproducibility plot exported via <code>src/optical-simulators/export_publication_plots.py</code> and verified by <strong>10 automated unit tests</strong> in <code>test_optics_physics.py</code>. View full LaTeX derivations and embedded code outputs in the <a href="https://github.com/soham0777/inventx-2026-iit-jammu-journey/blob/main/notebooks/gullstrand_helmet_optics_walkthrough.ipynb" target="_blank" rel="noopener noreferrer">Executed Jupyter Optical Workbench &rarr;</a></figcaption>
         </figure>
       </section>
 
@@ -156,9 +165,45 @@
         </div>
       </section>
 
-      <!-- SECTION 4: PINLOCK & 17-PATENT BENCHMARK -->
+      <!-- SECTION 3B / 4: LIVE 3D STL & ZOO KCL CAD MESH TURNTABLE -->
+      <section id="cad-turntable">
+        <h2>4. Interactive 3D <code>.STL</code> &amp; Parametric Zoo KCL CAD Turntable <span class="tag tag-evidence">5 Archived Meshes</span></h2>
+        <p>Inspect the generic <strong>Zoo KCL v2.0 Dual Cantilever Snap-Fit Locking Bracket</strong> (<code>56 &times; 14 &times; 44 mm</code>, extruded from <code>src/cad-cantilever-concept/dual_cantilever_bracket.kcl</code>) alongside the actual <strong>Orientation-Day 3D-printer binaries</strong> queued on <code>30 May 2026 (12:44–13:36 IST)</code>. Drag anywhere on the blueprint canvas to orbit in 3D:</p>
+
+        <div class="calc-panel" aria-labelledby="cadlab-title">
+          <h3 id="cadlab-title" style="margin-top:0;">3D Blueprint Mesh Inspector (Zero External WebGL / CDN Dependencies)</h3>
+          <div class="filter-row" role="group" aria-label="Select Archived 3D Mesh">
+            <button type="button" class="filter-btn is-active" data-cad-part="kcl_bracket" aria-pressed="true">Zoo KCL Cantilever Bracket</button>
+            <button type="button" class="filter-btn" data-cad-part="buckle_32mm" aria-pressed="false">32 mm Snap Buckle (.stl)</button>
+            <button type="button" class="filter-btn" data-cad-part="bowl_hinge" aria-pressed="false">Bowl-Holder Hinge (.stl)</button>
+            <button type="button" class="filter-btn" data-cad-part="spring_clip" aria-pressed="false">Compliant Clip (.stl)</button>
+            <button type="button" class="filter-btn" data-cad-part="spoon_v4" aria-pressed="false">Utensil v4 (.stl)</button>
+          </div>
+
+          <div class="cad-stage-wrap">
+            <canvas id="cad-3d-canvas" width="760" height="340" aria-label="Interactive 3D rotatable mesh viewer for archived STL rapid prints and Zoo KCL cantilever geometry">
+              Interactive 3D CAD viewer requires JavaScript; static 4-panel STL blueprint sheet is available on the Overview and Documentary pages.
+            </canvas>
+          </div>
+
+          <div class="toggle-row">
+            <label><input type="checkbox" id="cad-autospin" checked> <span>Auto-Rotate 3D Turntable</span></label>
+            <label><input type="checkbox" id="cad-wireframe"> <span>Blueprint Wireframe Mode</span></label>
+            <button type="button" id="cad-reset-view" class="btn-copy">Reset Isometric Angle</button>
+          </div>
+
+          <div class="calc-readout" aria-live="polite">
+            <div class="metric-box"><span>Active CAD Part</span><strong id="cad-out-title" style="font-size:0.95rem;">Dual Cantilever Snap-Fit Locking Bracket (Zoo KCL v2.0)</strong></div>
+            <div class="metric-box"><span>Envelope Bounding Box</span><strong id="cad-out-bbox">56.0 &times; 14.0 &times; 44.0 mm</strong></div>
+            <div class="metric-box"><span>Mesh Triangle Count</span><strong id="cad-out-orig">92 tris (92 web)</strong></div>
+            <div class="metric-box"><span>Archive Provenance</span><strong id="cad-out-meta" style="font-size:0.86rem;">Parametric Code CAD &middot; 1.0 mm Root Fillets</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: PINLOCK & 17-PATENT BENCHMARK -->
       <section id="prior-art">
-        <h2>4. Reverse-Engineering Pinlock &amp; Prior Art (17 Patents Analyzed)</h2>
+        <h2>5. Reverse-Engineering Pinlock &amp; Prior Art (17 Patents Analyzed)</h2>
         <p>Studying 10 Pinlock B.V. patents alongside 7 helmet-optics disclosures (<code>DE 101 33 810 C1</code>, <code>US 7,798,635 B1</code>, <code>US 9,918,508 B2</code>, <code>US 11,350,689 B2</code>, <code>VISI-CLEAR</code>, <code>WO 1996/012985 A1</code>, <code>WO 2013/055217 A2</code>) proved mathematically why Pinlock-mounted prescription inserts cannot scale across Indian helmets:</p>
         <figure class="figure-frame">
           <img src="./assets/charts/pinlock-brand-spacing-incompatibility.png" alt="Pinlock 180 to 240 mm brand pin spacing spread and 0.5 to 2.5 mm air-gap tiers" loading="lazy">
@@ -166,18 +211,18 @@
         </figure>
       </section>
 
-      <!-- SECTION 5: IPD & PRENTICE'S RULE -->
+      <!-- SECTION 6: IPD & PRENTICE'S RULE -->
       <section id="ipd-prentice">
-        <h2>5. Anthropometric IPD Variation &amp; Prentice's Rule Alignment</h2>
+        <h2>6. Anthropometric IPD Variation &amp; Prentice's Rule Alignment</h2>
         <figure class="figure-frame">
           <img src="./assets/charts/ipd-prentice-prism-tolerance.png" alt="Indian regional IPD means (60.5 to 65.0 mm) and Prentice's Rule prism diopter curves" loading="lazy">
           <figcaption class="figure-caption"><strong>Why Fixed Inserts Induce Headaches:</strong> Adult IPD spans <code>60–70 mm</code>; by Prentice's Rule (&Delta; = <em>c</em>&middot;|<em>F</em>|), a <code>2 mm</code> mismatch on <code>-4.00 D</code> induces <code>0.8 &Delta;</code> prism (&gt;0.5 &Delta; comfort limit), mandating precision <strong>Acetal (POM)</strong> lateral adjustment tracks.</figcaption>
         </figure>
       </section>
 
-      <!-- SECTION 6: MATERIALS, ATTRIBUTION & CODE -->
+      <!-- SECTION 7: MATERIALS, 2027 VALIDATION ROADMAP & CODE -->
       <section id="materials">
-        <h2>6. Material Stack, Team Attribution &amp; Open Code</h2>
+        <h2>7. Material Stack, 2027 Homologation Validation Roadmap &amp; Shared Credit</h2>
         <div class="table-wrap">
           <table>
             <thead>
@@ -192,6 +237,17 @@
             </tbody>
           </table>
         </div>
+        <div class="callout">
+          <strong>2027 Complete Patent &amp; Hardware Homologation Roadmap (<code>20 Sep 2026 &rarr; 20 Sep 2027</code>):</strong> Ahead of the 12-month Indian Complete Specification deadline under Section 9, four formal bench campaigns bridge our TRL-4 Finale prototype to road homologation:
+          <ul style="margin:0.5rem 0 0.25rem;">
+            <li><strong>VAL-01 (Astigmatic Torsional Rig):</strong> Swept-sine motorcycle vibration (<code>15–120 Hz</code>) verifying toric lens twist stays within <strong>&plusmn;2.0&deg;</strong> (<em>F</em><sub>err</sub> = 2|<em>C</em>|sin|&Delta;&theta;| &le; 0.18 D at &minus;2.50 D cylinder).</li>
+            <li><strong>VAL-02 (Acetal Dust &amp; Sweat Endurance):</strong> <code>2,500</code> IPD actuation cycles with ISO 12103-1 fine dust + synthetic sweat holding <strong>&plusmn;0.65 mm</strong> Prentice centration.</li>
+            <li><strong>VAL-03 (Indian Climate Creep Soak):</strong> Static shear soak across <code>&minus;10 &deg;C</code> Himalayan cold to <code>+65 &deg;C / 85% RH</code> parked-tarmac heat.</li>
+            <li><strong>VAL-04 (BIS IS 4151 &amp; UN ECE R22.06 Audit):</strong> Zero EPS liner modification, sacrificial breakaway release outside headform anvil zones, and &ge;80% clear luminous transmittance.</li>
+          </ul>
+          <small>Full protocol specification: <a href="https://github.com/soham0777/inventx-2026-iit-jammu-journey/blob/main/docs/case-study/2027-complete-patent-validation-roadmap.md" target="_blank" rel="noopener noreferrer"><code>docs/case-study/2027-complete-patent-validation-roadmap.md</code> &rarr;</a></small>
+        </div>
+
         <p><strong>Shared Credit:</strong> Survey architecture (<code>N = 114</code>) &amp; industrial storytelling by <strong>Gurneet Kaur</strong> (<em>GNA University</em>); mechanical CAD collaboration, pitch scripting, &amp; fit demonstrations by <strong>Kushal Singh</strong> (<em>DTU</em>); Python Gullstrand optical simulators, 17-patent &amp; 7-paper synthesis, clinical trial-frame check, &amp; twilight motorcycle tests by <strong>Soham Prabhakar Kadu</strong> (<em>Sanjivani University</em>). Provisional Patent <code>202611112743</code> is co-owned equally across all three inventors.</p>
         <p>
           <a class="btn btn-primary" href="./design-thinking.html">Open 81-Cell Lotus &amp; Week 4 Autopsy Lab &rarr;</a>
@@ -209,6 +265,7 @@
   </footer>
 
   <script src="./scripts/site.js" defer></script>
+  <script src="./assets/meshes/cad-meshes.js" defer></script>
   <script src="./scripts/interactive-labs.js" defer></script>
 </body>
 </html>

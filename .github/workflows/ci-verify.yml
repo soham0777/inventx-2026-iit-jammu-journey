@@ -17,11 +17,13 @@ jobs:
       - name: Install numerical dependencies
         run: pip install numpy
       - name: Run Gullstrand & Prentice optical physics unit tests
-        run: python -m unittest discover -s src/optical-simulators/tests -p "test_*.py" -v
-      - name: Verify internal Markdown/HTML links & zero PII leakage
+        run: |
+          python -m unittest discover -s src/optical-simulators/tests -p "test_*.py" -v
+          python src/optical-simulators/vertex_distance_calculator.py --vd 30 --spec-vd 12
+      - name: Verify internal Markdown/HTML links, executed Jupyter notebook & zero PII leakage
         run: |
           python - << 'EOF'
-          import os, re, urllib.parse, py_compile
+          import os, re, json, urllib.parse, py_compile
           pii_email = re.compile(r"[A-Za-z0-9._%+-]+@(?:gmail\.com|dtu\.ac\.in|iitjammu\.ac\.in|coeptech\.ac\.in|makerbhavanfoundation\.org)", re.I)
           pii_phone = re.compile(r"(?:\+91[-\s]?\d{5}[-\s]?\d{5}|\b[6-9]\d{9}\b)")
           broken, pii = [], []
@@ -32,7 +34,11 @@ jobs:
                   ext = os.path.splitext(fn)[1].lower()
                   if ext == ".py":
                       py_compile.compile(full, doraise=True)
-                  if ext not in {".md", ".html", ".css", ".js", ".py", ".json", ".svg"}:
+                  if ext == ".ipynb":
+                      nb = json.loads(open(full, encoding="utf-8").read())
+                      assert nb.get("nbformat") == 4
+                      assert all(c.get("outputs") for c in nb.get("cells", []) if c.get("cell_type") == "code")
+                  if ext not in {".md", ".html", ".css", ".js", ".py", ".json", ".svg", ".ipynb"}:
                       continue
                   txt = open(full, encoding="utf-8").read()
                   for m in pii_email.finditer(txt): pii.append((full, m.group(0)))

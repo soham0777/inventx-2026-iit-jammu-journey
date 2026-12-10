@@ -132,4 +132,64 @@
       });
     });
   }
+
+  // 4. Subtle Top Editorial Reading Progress Bar
+  const progressEl = document.createElement("div");
+  progressEl.className = "reading-progress";
+  progressEl.setAttribute("aria-hidden", "true");
+  document.body.prepend(progressEl);
+
+  function updateScrollProgress() {
+    const docEl = document.documentElement;
+    const scrollTop = window.scrollY || docEl.scrollTop || 0;
+    const maxScroll = Math.max(1, docEl.scrollHeight - window.innerHeight);
+    const pct = Math.min(100, Math.max(0, (scrollTop / maxScroll) * 100));
+    progressEl.style.width = pct.toFixed(1) + "%";
+  }
+  window.addEventListener("scroll", updateScrollProgress, { passive: true });
+  updateScrollProgress();
+
+  // 5. 1-Click Copy Markdown Template Buttons (Handbook Page)
+  const copyBtns = document.querySelectorAll("[data-copy-target]");
+  if (copyBtns.length) {
+    copyBtns.forEach((btn) => {
+      const defaultLabel = btn.textContent;
+      btn.addEventListener("click", () => {
+        const targetId = btn.getAttribute("data-copy-target");
+        const codeEl = targetId ? document.getElementById(targetId) : null;
+        if (!codeEl) return;
+        const text = codeEl.textContent || "";
+
+        function showCopied() {
+          btn.classList.add("is-copied");
+          btn.textContent = "✓ Copied Markdown";
+          setTimeout(() => {
+            btn.classList.remove("is-copied");
+            btn.textContent = defaultLabel;
+          }, 2200);
+        }
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(showCopied).catch(() => fallbackCopy(text, showCopied));
+        } else {
+          fallbackCopy(text, showCopied);
+        }
+      });
+    });
+  }
+
+  function fallbackCopy(text, onDone) {
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try {
+      document.execCommand("copy");
+      onDone();
+    } catch (e) { /* Ignore */ }
+    document.body.removeChild(ta);
+  }
 })();
