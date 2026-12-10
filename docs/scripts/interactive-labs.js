@@ -39,9 +39,8 @@
       specVdMm: 12.0,
     };
 
-    const EYE_AXIAL = { myopia: 25.5, normal: 24.0, hyperopia: 22.5 };
-    // Exact refractive error matched to Gullstrand schematic baseline so -4.25D at 12mm focuses cleanly on 25.5mm retina
-    const EYE_BASE_CORNEAL_POWER = 48.205128 + 20.0; // (1.376-1)/7.8*1000 + 20 D = 68.205 D
+    const EYE_AXIAL = { myopia: 25.88, normal: 24.0, hyperopia: 22.60 };
+    const EYE_TARGET_FC = { myopia: -4.2695, normal: 0.0, hyperopia: 3.6534 };
 
     ui.eyeBtns.forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -58,9 +57,9 @@
     });
 
     function traceSingleWave(xMmToPx, yMmToPx, vdMm, activePowerD, y0Mm, axialMm, wave) {
-      let nc = 1.376, naq = 1.336, nvit = 1.336, pEyeLens = 20.0, stroke = "#d97706";
-      if (wave === "red") { nc = 1.373; naq = 1.334; nvit = 1.334; pEyeLens = 19.7; stroke = "rgba(220,38,38,0.68)"; }
-      if (wave === "blue") { nc = 1.379; naq = 1.338; nvit = 1.338; pEyeLens = 20.3; stroke = "rgba(37,99,235,0.68)"; }
+      let nc = 1.376, naq = 1.336, nvit = 1.336, pEyeLens = 10.498, stroke = "#d97706";
+      if (wave === "red") { nc = 1.373; naq = 1.334; nvit = 1.334; pEyeLens = 10.22; stroke = "rgba(220,38,38,0.68)"; }
+      if (wave === "blue") { nc = 1.379; naq = 1.338; nvit = 1.338; pEyeLens = 10.78; stroke = "rgba(37,99,235,0.68)"; }
       if (wave === "green") { stroke = ui.chromToggle && ui.chromToggle.checked ? "rgba(15,118,110,0.82)" : "rgba(217,119,6,0.88)"; }
 
       const lensX = -vdMm;
@@ -260,12 +259,13 @@
           traceSingleWave(xMmToPx, yMmToPx, vdMm, activePower, y0, axialMm, "blue");
         }
       }
-      const meanBlurMm = blurSum / Math.max(1, count);
-      if (meanBlurMm < 0.38) {
-        ui.outFocus.textContent = "Sharp Retinal Focus (blur <0.4 mm)";
+      const targetFc = EYE_TARGET_FC[state.eyeMode] || 0.0;
+      const diopterErr = Math.abs(effectiveCornealNow - targetFc);
+      if (diopterErr <= 0.15) {
+        ui.outFocus.textContent = "Sharp Retinal Focus (≤0.15 D ISO)";
         ui.outFocus.style.color = "#0f766e";
       } else {
-        ui.outFocus.textContent = "Retinal Defocus (" + meanBlurMm.toFixed(2) + " mm blur circle)";
+        ui.outFocus.textContent = "Defocus (" + diopterErr.toFixed(2) + " D vergence err)";
         ui.outFocus.style.color = "#9f1239";
       }
 
