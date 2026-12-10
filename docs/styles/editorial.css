@@ -442,9 +442,23 @@ blockquote.verbatim cite {
   align-items: start;
 }
 
+.two-col-doc > * {
+  min-width: 0;
+}
+
+code {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  background: var(--bg-subtle);
+  padding: 0.08rem 0.32rem;
+  border-radius: 4px;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
 .toc-sidebar {
   position: sticky;
-  top: 4.8rem;
+  top: 5.25rem;
   background: var(--bg-surface);
   border: 1px solid var(--border-hairline);
   border-radius: 8px;
@@ -539,7 +553,7 @@ th {
 
 .calc-readout {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.9rem;
   margin-top: 1rem;
   padding-top: 1rem;
@@ -617,11 +631,20 @@ th {
 }
 
 @media (max-width: 860px) {
+  .site-header {
+    position: static;
+  }
   .hero-grid,
   .two-col-doc {
     grid-template-columns: 1fr;
   }
   .toc-sidebar {
     position: static;
+  }
+}
+
+@media (max-width: 560px) {
+  .calc-readout {
+    grid-template-columns: 1fr;
   }
 }
