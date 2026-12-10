@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 500" width="100%" role="img" aria-labelledby="dd-title dd-desc">
+  <title id="dd-title">InventX 2026 Double Diamond Design Process</title>
+  <desc id="dd-desc">Chronological diagram connecting Empathy, Problem Definition, Week 4 Critique Pivot, and Optical Engineering Delivery across Weeks 1 to 6 at IIT Jammu.</desc>
+  <rect width="1120" height="500" fill="#faf7f2" rx="12"/>
+  <text x="48" y="48" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#14213d">InventX 2026 Process: Empathize -> Critique -> Pivot -> Deliver</text>
+  <text x="48" y="72" font-family="system-ui, sans-serif" font-size="13" fill="#475569">How non-linear evaluation pressure in Week 4 forced a deeper return to first-principles optical engineering (Team 10 Case Trajectory)</text>
+
+  <!-- Diamond 1: Discover / Define -->
+  <polygon points="80,255 270,125 460,255 270,385" fill="#e0f2fe" stroke="#0369a1" stroke-width="2.5"/>
+  <!-- Diamond 2: Develop / Deliver -->
+  <polygon points="560,255 795,115 1030,255 795,395" fill="#fef3c7" stroke="#b45309" stroke-width="2.5"/>
+
+  <!-- Phase dividers -->
+  <line x1="270" y1="115" x2="270" y2="395" stroke="#0369a1" stroke-dasharray="5,5" stroke-width="1.5"/>
+  <line x1="795" y1="105" x2="795" y2="405" stroke="#b45309" stroke-dasharray="5,5" stroke-width="1.5"/>
+
+  <!-- Week 4 Reckoning Loop Arrow -->
+  <path d="M 550 255 C 520 435, 310 445, 290 388" fill="none" stroke="#be123c" stroke-width="2.8" stroke-dasharray="7,4"/>
+  <polygon points="285,385 296,392 287,398" fill="#be123c"/>
+  <rect x="332" y="418" width="236" height="54" rx="8" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+  <text x="450" y="440" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" fill="#9f1239">WEEK 4 PIVOT (23–25 Jun)</text>
+  <text x="450" y="458" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#881337">Vertex Distance "Grade F" -> Reject Drilling</text>
+
+  <!-- Stage Labels -->
+  <rect x="92" y="96" width="150" height="28" rx="6" fill="#0369a1"/>
+  <text x="167" y="115" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">1. DISCOVER (Wk 1–3)</text>
+
+  <rect x="296" y="96" width="150" height="28" rx="6" fill="#0f766e"/>
+  <text x="371" y="115" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">2. DEFINE (Wk 3–4)</text>
+
+  <rect x="615" y="90" width="160" height="28" rx="6" fill="#b45309"/>
+  <text x="695" y="109" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">3. DEVELOP (Wk 4–5)</text>
+
+  <rect x="835" y="90" width="160" height="28" rx="6" fill="#14213d"/>
+  <text x="915" y="109" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">4. DELIVER (Wk 6+)</text>
+
+  <!-- Inner Bullet Texts -->
+  <g font-family="system-ui, sans-serif" font-size="11.5" fill="#0f172a">
+    <text x="175" y="218" text-anchor="middle" font-weight="bold">Empathy &amp; Field</text>
+    <text x="175" y="238" text-anchor="middle">114-Rider Survey</text>
+    <text x="175" y="256" text-anchor="middle">Jammu Eye Hospital</text>
+    <text x="175" y="274" text-anchor="middle">66.7% Unsafe Vision</text>
+    <text x="175" y="292" text-anchor="middle">Literature Prior Art</text>
+
+    <text x="360" y="218" text-anchor="middle" font-weight="bold">Converged Core Need</text>
+    <text x="360" y="238" text-anchor="middle">Ear/Temple Squeeze</text>
+    <text x="360" y="256" text-anchor="middle">Fogging &amp; Lens Shift</text>
+    <text x="360" y="274" text-anchor="middle">v1 Pinlock Pitch</text>
+    <text x="360" y="292" text-anchor="middle">(Replaced in Wk 4)</text>
+
+    <text x="690" y="210" text-anchor="middle" font-weight="bold">Optics &amp; Architecture</text>
+    <text x="690" y="230" text-anchor="middle">Python Ray Simulators</text>
+    <text x="690" y="248" text-anchor="middle">53 mm / 110.4° FOV</text>
+    <text x="690" y="266" text-anchor="middle">3M VHB vs Drilling</text>
+    <text x="690" y="284" text-anchor="middle">Zoo KCL &amp; Fusion CAD</text>
+    <text x="690" y="302" text-anchor="middle">SLA Clear Optics Prep</text>
+
+    <text x="902" y="218" text-anchor="middle" font-weight="bold">Validation &amp; Legacy</text>
+    <text x="902" y="238" text-anchor="middle">SMK Road Tests (9 Jul)</text>
+    <text x="902" y="256" text-anchor="middle">Finale Jury Booth (10 Jul)</text>
+    <text x="902" y="274" text-anchor="middle">IPO Provisional Patent</text>
+    <text x="902" y="292" text-anchor="middle">Open Student Field Guide</text>
+  </g>
+
+  <!-- Pivot node -->
+  <circle cx="510" cy="255" r="38" fill="#14213d" stroke="#ffffff" stroke-width="3"/>
+  <text x="510" y="250" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#ffffff">MID-POINT</text>
+  <text x="510" y="266" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#fbbf24">GATE</text>
+</svg>

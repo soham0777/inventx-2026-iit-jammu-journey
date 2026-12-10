@@ -1,0 +1,27 @@
+name: Add Educational Resource or Tip
+description: Propose a student preparation tip, prototyping checklist improvement, or optical learning resource.
+title: "[Resource]: "
+labels: ["enhancement", "handbook"]
+body:
+  - type: markdown
+    attributes:
+      value: Help future InventX applicants and engineering builders learn faster without exposing private records.
+  - type: dropdown
+    id: section
+    attributes:
+      label: Handbook Section
+      options:
+        - Pre-Arrival & Logistics
+        - Empathy & Design Thinking
+        - Prototyping & Materials
+        - Reviews & Storytelling
+        - Optical Simulators / Code
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Content or Link
+      description: Distinguish clearly between verifiable facts and general student advice.
+    validations:
+      required: true

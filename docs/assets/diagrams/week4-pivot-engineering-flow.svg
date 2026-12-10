@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 540" width="100%" role="img" aria-labelledby="wk4-title wk4-desc">
+  <title id="wk4-title">Week 4 Evaluation Critique to Engineering Pivot Map</title>
+  <desc id="wk4-desc">Flowchart mapping each critical objection raised during InventX Week 4 evaluation directly to the engineering change enacted in Weeks 5 and 6.</desc>
+  <rect width="1100" height="540" fill="#faf7f2" rx="12"/>
+  <text x="44" y="44" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#14213d">How Critical Week 4 Feedback Engineered the Final System</text>
+  <text x="44" y="66" font-family="system-ui, sans-serif" font-size="13" fill="#475569">Documented Q&amp;A critiques (23–25 June 2026) paired with Team 10's verified architectural responses</text>
+
+  <!-- Left Column Header -->
+  <rect x="44" y="92" width="430" height="36" rx="6" fill="#9f1239"/>
+  <text x="259" y="115" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">EVALUATOR OBJECTION (WEEK 4 REVIEW)</text>
+
+  <!-- Right Column Header -->
+  <rect x="576" y="92" width="480" height="36" rx="6" fill="#0f766e"/>
+  <text x="816" y="115" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">ENGINEERING PIVOT &amp; VERIFIED RESOLUTION (WK 5–6)</text>
+
+  <!-- Rows 1..5 -->
+  <!-- Row 1 -->
+  <rect x="44" y="144" width="430" height="62" rx="8" fill="#fff1f2" stroke="#fda4af" stroke-width="1.5"/>
+  <text x="60" y="168" font-family="system-ui, sans-serif" font-size="12.5" font-weight="bold" fill="#881337">1. Visor-Pin Mounting &amp; Drilling ("drill a hole?")</text>
+  <text x="60" y="188" font-family="system-ui, sans-serif" font-size="11.5" fill="#475569">Poking holes or overloading visor pins weakens safety &amp; breaks flip action.</text>
+  <line x1="474" y1="175" x2="568" y2="175" stroke="#14213d" stroke-width="2.5"/>
+  <polygon points="564,169 576,175 564,181" fill="#14213d"/>
+  <rect x="576" y="144" width="480" height="62" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+  <text x="592" y="168" font-family="system-ui, sans-serif" font-size="12.5" font-weight="bold" fill="#065f46">Non-Invasive Structural Bonding + Internal Viewport Mount</text>
+  <text x="592" y="188" font-family="system-ui, sans-serif" font-size="11.5" fill="#334155">Replaced shell drilling with 3M VHB 4910/4939 acrylic bonding; decoupled visor.</text>
+
+  <!-- Row 2 -->
+  <rect x="44" y="220" width="430" height="62" rx="8" fill="#fff1f2" stroke="#fda4af" stroke-width="1.5"/>
+  <text x="60" y="244" font-family="system-ui, sans-serif" font-size="12.5" font-weight="bold" fill="#881337">2. Vertex Distance Optical Shift (Grade F)</text>
+  <text x="60" y="264" font-family="system-ui, sans-serif" font-size="11.5" fill="#475569">Pushing Rx 26–28 mm forward alters effective corneal diopter power.</text>
+  <line x1="474" y1="251" x2="568" y2="251" stroke="#14213d" stroke-width="2.5"/>
+  <polygon points="564,245 576,251 564,257" fill="#14213d"/>
+  <rect x="576" y="220" width="480" height="62" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+  <text x="592" y="244" font-family="system-ui, sans-serif" font-size="12.5" font-weight="bold" fill="#065f46">Gullstrand Ray Simulator &amp; Vertex Compensation Curves</text>
+  <text x="592" y="264" font-family="system-ui, sans-serif" font-size="11.5" fill="#334155">Built Python ABCD optical models + ophthalmologic trial-frame validation.</text>
+
+  <!-- Row 3 -->
+  <rect x="44" y="296" width="430" height="62" rx="8" fill="#fff1f2" stroke="#fda4af" stroke-width="1.5"/>
+  <text x="60" y="320" font-family="system-ui, sans-serif" font-size="12.5" font-weight="bold" fill="#881337">3. Narrow Tunnel-Vision Risk at Extended VD</text>
+  <text x="60" y="340" font-family="system-ui, sans-serif" font-size="11.5" fill="#475569">Moving small eyeglasses forward sharply restricts angular field of view.</text>
+  <line x1="474" y1="327" x2="568" y2="327" stroke="#14213d" stroke-width="2.5"/>
+  <polygon points="564,321 576,327 564,333" fill="#14213d"/>
+  <rect x="576" y="296" width="480" height="62" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+  <text x="592" y="320" font-family="system-ui, sans-serif" font-size="12.5" font-weight="bold" fill="#065f46">53 mm Lens Blank Calibration (~110.4° Horiz. FOV)</text>
+  <text x="592" y="340" font-family="system-ui, sans-serif" font-size="11.5" fill="#334155">Calculated wide-aperture lens carrier + adjustable interpupillary (IPD) rails.</text>
+
+  <!-- Row 4 -->
+  <rect x="44" y="372" width="430" height="62" rx="8" fill="#fff1f2" stroke="#fda4af" stroke-width="1.5"/>
+  <text x="60" y="396" font-family="system-ui, sans-serif" font-size="12.5" font-weight="bold" fill="#881337">4. Off-Bike Spectacle Convenience (Grade D-)</text>
+  <text x="60" y="416" font-family="system-ui, sans-serif" font-size="11.5" fill="#475569">Rider still needs vision clarity after unbuckling helmet at destination.</text>
+  <line x1="474" y1="403" x2="568" y2="403" stroke="#14213d" stroke-width="2.5"/>
+  <polygon points="564,397 576,403 564,409" fill="#14213d"/>
+  <rect x="576" y="372" width="480" height="62" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+  <text x="592" y="396" font-family="system-ui, sans-serif" font-size="12.5" font-weight="bold" fill="#065f46">Modular Detachable Lens Carrier Concept</text>
+  <text x="592" y="416" font-family="system-ui, sans-serif" font-size="11.5" fill="#334155">Tool-free quick release makes lens cleaning &amp; personal Rx swaps practical.</text>
+
+  <!-- Row 5 -->
+  <rect x="44" y="448" width="430" height="62" rx="8" fill="#fff1f2" stroke="#fda4af" stroke-width="1.5"/>
+  <text x="60" y="472" font-family="system-ui, sans-serif" font-size="12.5" font-weight="bold" fill="#881337">5. Prior-Art §103 Obviousness Warning</text>
+  <text x="60" y="492" font-family="system-ui, sans-serif" font-size="11.5" fill="#475569">Simple glue-on goggle frames overlap existing US7798635 &amp; Pinlock art.</text>
+  <line x1="474" y1="479" x2="568" y2="479" stroke="#14213d" stroke-width="2.5"/>
+  <polygon points="564,473 576,479 564,485" fill="#14213d"/>
+  <rect x="576" y="448" width="480" height="62" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+  <text x="592" y="472" font-family="system-ui, sans-serif" font-size="12.5" font-weight="bold" fill="#065f46">Distinct Multi-Axis Suspended Optics System -> Patent 202611112743</text>
+  <text x="592" y="492" font-family="system-ui, sans-serif" font-size="11.5" fill="#334155">Mapped 10+ prior patents cleanly &amp; authored original engineering specification.</text>
+</svg>

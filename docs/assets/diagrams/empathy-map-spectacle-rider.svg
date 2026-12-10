@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 660" width="100%" role="img" aria-labelledby="em-title em-desc">
+  <title id="em-title">Empathy Map: Spectacle-Wearing Two-Wheeler Riders</title>
+  <desc id="em-desc">Four-quadrant Empathy Map synthesized strictly from Team 10's 114-respondent rider comfort survey during InventX 2026.</desc>
+  <rect width="1100" height="660" fill="#faf7f2" rx="12"/>
+  <text x="44" y="46" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#14213d">Empathy Map: Spectacle-Wearing Two-Wheeler Commuter</text>
+  <text x="44" y="68" font-family="system-ui, sans-serif" font-size="13" fill="#475569">Synthesized strictly from primary research (N = 114 respondents, 04 Jun – 02 Jul 2026) — zero fabricated quotations</text>
+
+  <!-- Quadrants -->
+  <rect x="44" y="92" width="490" height="232" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8"/>
+  <rect x="566" y="92" width="490" height="232" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8"/>
+  <rect x="44" y="346" width="490" height="232" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8"/>
+  <rect x="566" y="346" width="490" height="232" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8"/>
+
+  <!-- Center persona pill -->
+  <circle cx="550" cy="335" r="76" fill="#14213d" stroke="#faf7f2" stroke-width="6"/>
+  <text x="550" y="320" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#ffffff">RIDER PERSONA</text>
+  <text x="550" y="340" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#e2e8f0">58.8% Daily Riders</text>
+  <text x="550" y="357" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#fbbf24">N = 114 Surveyed</text>
+
+  <!-- Quadrant Headers & Content -->
+  <text x="66" y="124" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#0369a1">SAYS (Reported Problems in Survey)</text>
+  <g font-family="system-ui, sans-serif" font-size="12.5" fill="#1e293b">
+    <text x="66" y="154">• 66.7% (76/114): Felt unsafe because they could not see clearly.</text>
+    <text x="66" y="180">• 62.3% (71/114): Rain, wind, and dust degrade clarity.</text>
+    <text x="66" y="206">• 41.2% (47/114): High-beam night riding &amp; rear glare hazard.</text>
+    <text x="66" y="232">• 29.8% (34/114): Spectacles fog inside closed visors.</text>
+    <text x="66" y="258">• Q8 Open Responses: Request affordable comfort + glare safety.</text>
+  </g>
+
+  <text x="606" y="124" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#b45309">THINKS (Priorities &amp; Trade-Offs)</text>
+  <g font-family="system-ui, sans-serif" font-size="12.5" fill="#1e293b">
+    <text x="606" y="154">• "Safety first (68.4%), then comfort (62.3%), ventilation (50%)."</text>
+    <text x="606" y="180">• "Weight (45.6%) and clear visibility (49.1%) matter on commutes."</text>
+    <text x="606" y="206">• "Do not drill or weaken my helmet's certified outer shell."</text>
+    <text x="606" y="232">• "Even if integrated lenses exist, what when I step off the bike?"</text>
+    <text x="606" y="258">• Concerns about compact helmet fit vs. corner sightlines.</text>
+  </g>
+
+  <text x="66" y="378" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#0f766e">DOES (Observed Routine Behavior)</text>
+  <g font-family="system-ui, sans-serif" font-size="12.5" fill="#1e293b">
+    <text x="66" y="408">• 46.5% struggle putting a helmet on over spectacle frames.</text>
+    <text x="66" y="434">• 41.2% struggle pulling frames off cleanly during removal.</text>
+    <text x="66" y="460">• 32.5% reach fingers into gaps to re-adjust shifted frames.</text>
+    <text x="66" y="486">• Leaves visor cracked open at traffic lights to clear condensation.</text>
+    <text x="66" y="512">• 15.8% experience frames shifting over bumpy roads.</text>
+  </g>
+
+  <text x="606" y="378" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#be123c">FEELS (Physical &amp; Emotional Strain)</text>
+  <g font-family="system-ui, sans-serif" font-size="12.5" fill="#1e293b">
+    <text x="606" y="408">• 33.3% (38/114): Pressure or pain around the ears.</text>
+    <text x="606" y="434">• 26.3% (30/114): Helmet feels claustrophobically tight.</text>
+    <text x="606" y="460">• 24.6% (28/114): Long-ride temple fatigue &amp; headaches.</text>
+    <text x="606" y="486">• 21.1% (24/114): Direct pressure on sides of the skull.</text>
+    <text x="606" y="512">• 80.7% (92/114) report at least one spectacle-helmet issue.</text>
+  </g>
+
+  <!-- Bottom takeaway strip -->
+  <rect x="44" y="594" width="1012" height="44" rx="8" fill="#14213d"/>
+  <text x="550" y="621" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#faf7f2">KEY INSIGHT: 79.8%–80.7% face friction because two independent objects (glasses arms + tight EPS/cheek foam) fight for the same temple volume.</text>
+</svg>

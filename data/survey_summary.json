@@ -1,0 +1,211 @@
+{
+  "title": "Rider Safety and Helmet Comfort Survey (Anonymized Aggregate Statistics)",
+  "source_attribution": "Primary user-research survey authored and distributed by Team 10 (survey lead: Gurneet Kaur) between 04 June 2026 and 02 July 2026.",
+  "total_responses": 114,
+  "collection_window": {
+    "start": "2026-06-04",
+    "end": "2026-07-02"
+  },
+  "key_findings": {
+    "felt_unsafe_due_to_poor_vision_yes": 76,
+    "felt_unsafe_due_to_poor_vision_pct": 66.7,
+    "any_spectacle_helmet_issue_count": 92,
+    "any_spectacle_helmet_issue_pct": 80.7,
+    "mechanical_fit_or_pressure_issue_count": 80,
+    "mechanical_fit_or_pressure_issue_pct": 70.2
+  },
+  "age_groups": [
+    {
+      "label": "18\u201325",
+      "count": 56,
+      "pct": 49.1
+    },
+    {
+      "label": "26\u201335",
+      "count": 18,
+      "pct": 15.8
+    },
+    {
+      "label": "36\u201345",
+      "count": 21,
+      "pct": 18.4
+    },
+    {
+      "label": "Above 45",
+      "count": 19,
+      "pct": 16.7
+    }
+  ],
+  "riding_frequency": [
+    {
+      "label": "Daily",
+      "count": 67,
+      "pct": 58.8
+    },
+    {
+      "label": "3\u20134 times a week",
+      "count": 19,
+      "pct": 16.7
+    },
+    {
+      "label": "Occasionally",
+      "count": 18,
+      "pct": 15.8
+    },
+    {
+      "label": "Rarely",
+      "count": 10,
+      "pct": 8.8
+    }
+  ],
+  "biggest_riding_problems": [
+    {
+      "label": "Rain/wind/dust",
+      "count": 71,
+      "pct": 62.3
+    },
+    {
+      "label": "Night riding",
+      "count": 47,
+      "pct": 41.2
+    },
+    {
+      "label": "Helmet discomfort",
+      "count": 41,
+      "pct": 36.0
+    },
+    {
+      "label": "Spectacles fogging",
+      "count": 34,
+      "pct": 29.8
+    },
+    {
+      "label": "Visibility problem",
+      "count": 24,
+      "pct": 21.1
+    }
+  ],
+  "felt_unsafe_clear_vision": [
+    {
+      "label": "Yes",
+      "count": 76,
+      "pct": 66.7
+    },
+    {
+      "label": "No",
+      "count": 38,
+      "pct": 33.3
+    }
+  ],
+  "spectacles_helmet_problems": [
+    {
+      "label": "Difficulty putting on the helmet",
+      "count": 53,
+      "pct": 46.5
+    },
+    {
+      "label": "Difficulty removing the helmet",
+      "count": 47,
+      "pct": 41.2
+    },
+    {
+      "label": "Pressure or pain around the ears",
+      "count": 38,
+      "pct": 33.3
+    },
+    {
+      "label": "Difficulty adjusting spectacles after wearing the helmet",
+      "count": 37,
+      "pct": 32.5
+    },
+    {
+      "label": "Helmet feels too tight with spectacles",
+      "count": 30,
+      "pct": 26.3
+    },
+    {
+      "label": "Reduced comfort during long rides",
+      "count": 28,
+      "pct": 24.6
+    },
+    {
+      "label": "Pressure on the sides of the head",
+      "count": 24,
+      "pct": 21.1
+    },
+    {
+      "label": "No issues",
+      "count": 22,
+      "pct": 19.3
+    },
+    {
+      "label": "Spectacles shifting while riding",
+      "count": 18,
+      "pct": 15.8
+    },
+    {
+      "label": "Spectacles falling off position",
+      "count": 11,
+      "pct": 9.6
+    }
+  ],
+  "priority_helmet_features": [
+    {
+      "label": "Safety",
+      "count": 78,
+      "pct": 68.4
+    },
+    {
+      "label": "Comfort",
+      "count": 71,
+      "pct": 62.3
+    },
+    {
+      "label": "Ventilation",
+      "count": 57,
+      "pct": 50.0
+    },
+    {
+      "label": "Visibility",
+      "count": 56,
+      "pct": 49.1
+    },
+    {
+      "label": "Weight",
+      "count": 52,
+      "pct": 45.6
+    },
+    {
+      "label": "Easy wearing with spectacles",
+      "count": 43,
+      "pct": 37.7
+    }
+  ],
+  "self_reported_vision": [
+    {
+      "label": "I do not have a vision problem",
+      "count": 51,
+      "pct": 44.7
+    },
+    {
+      "label": "Difficulty seeing distant objects",
+      "count": 37,
+      "pct": 32.5
+    },
+    {
+      "label": "Both near and distant vision problems",
+      "count": 14,
+      "pct": 12.3
+    },
+    {
+      "label": "Difficulty seeing nearby objects",
+      "count": 12,
+      "pct": 10.5
+    },
+    {
+      "label": "Not sure",
+      "count": 10,
+      "pct": 8.8
+    }
+  ]
+}

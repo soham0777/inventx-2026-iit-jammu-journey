@@ -1,0 +1,27 @@
+name: Factual Correction
+description: Report a historical inaccuracy, broken link, mathematical error, or privacy concern.
+title: "[Correction]: "
+labels: ["documentation", "bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you for helping keep this documentary archive accurate and responsible.
+  - type: input
+    id: location
+    attributes:
+      label: Page or File Path
+      placeholder: e.g., docs/chapters/05-week4-critique-and-the-engineering-pivot.md
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What needs correction?
+      description: Describe the inaccuracy, mathematical note, or privacy concern clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Supporting Public Reference (if applicable)
+      description: Link or cite an official public announcement, formula reference, or repository file.

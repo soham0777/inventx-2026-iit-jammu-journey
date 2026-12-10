@@ -1,0 +1,273 @@
+// Dual Cantilever Snap-Fit Locking Bracket
+// One-piece engineering snap bracket with mirrored cantilever hooks and relief gaps.
+@settings(defaultLengthUnit = mm, kclVersion = 2.0)
+
+materialColor = "#8f9396"
+
+overallWidth = 56mm
+overallHeight = 44mm
+partDepth = 14mm
+sideArmWidth = 6mm
+topBridgeHeight = 8mm
+nominalWallThickness = 2.5mm
+beamThickness = 2.5mm
+reliefGap = 2.75mm
+beamLength = 29.3mm
+hookProjection = 3.2mm
+leadRampRise = 4.1mm
+hookHeight = 3.6mm
+rootFilletRadius = 1mm
+
+halfOverallWidth = overallWidth / 2
+rightArmInnerX = overallWidth - sideArmWidth
+rightBeamOuterXLocal = rightArmInnerX - reliefGap
+rightBeamInnerXLocal = rightBeamOuterXLocal - beamThickness
+rightHookTipXLocal = rightBeamInnerXLocal - hookProjection
+leftArmInnerX = sideArmWidth
+leftBeamOuterXLocal = leftArmInnerX + reliefGap
+leftBeamInnerXLocal = leftBeamOuterXLocal + beamThickness
+leftHookTipXLocal = leftBeamInnerXLocal + hookProjection
+beamRootZ = -topBridgeHeight
+beamTipZ = beamRootZ - beamLength
+hookRetainBottomZ = beamTipZ + leadRampRise
+hookRetainTopZ = hookRetainBottomZ + hookHeight
+centralUndersideSpan = overallWidth - (2 * (sideArmWidth + reliefGap + beamThickness))
+beamUpperLength = beamLength - leadRampRise - hookHeight
+sideArmOpenLength = overallHeight - topBridgeHeight
+
+// One closed solver profile: outer U-frame plus both inward cantilevers and snap hooks.
+snapProfileSketch = sketch(on = XZ) {
+  topEdge = line(start = [var 0mm, var 0mm], end = [var 56mm, var 0mm])
+  rightOuterFace = line(start = [var 56mm, var 0mm], end = [var 56mm, var -44mm])
+  rightBottomFace = line(start = [var 56mm, var -44mm], end = [var 50mm, var -44mm])
+  rightInnerFace = line(start = [var 50mm, var -44mm], end = [var 50mm, var -8mm])
+  rightReliefTop = line(start = [var 50mm, var -8mm], end = [var 47.25mm, var -8mm])
+  rightBeamOuterFace = line(start = [var 47.25mm, var -8mm], end = [var 47.25mm, var -37.3mm])
+  rightFreeEnd = line(start = [var 47.25mm, var -37.3mm], end = [var 44.75mm, var -37.3mm])
+  rightLeadRamp = line(start = [var 44.75mm, var -37.3mm], end = [var 41.55mm, var -33.2mm])
+  rightRetainingFace = line(start = [var 41.55mm, var -33.2mm], end = [var 41.55mm, var -29.6mm])
+  rightLockShelf = line(start = [var 41.55mm, var -29.6mm], end = [var 44.75mm, var -29.6mm])
+  rightBeamInnerFace = line(start = [var 44.75mm, var -29.6mm], end = [var 44.75mm, var -8mm])
+  centerUnderside = line(start = [var 44.75mm, var -8mm], end = [var 11.25mm, var -8mm])
+  leftBeamInnerFace = line(start = [var 11.25mm, var -8mm], end = [var 11.25mm, var -29.6mm])
+  leftLockShelf = line(start = [var 11.25mm, var -29.6mm], end = [var 14.45mm, var -29.6mm])
+  leftRetainingFace = line(start = [var 14.45mm, var -29.6mm], end = [var 14.45mm, var -33.2mm])
+  leftLeadRamp = line(start = [var 14.45mm, var -33.2mm], end = [var 11.25mm, var -37.3mm])
+  leftFreeEnd = line(start = [var 11.25mm, var -37.3mm], end = [var 8.75mm, var -37.3mm])
+  leftBeamOuterFace = line(start = [var 8.75mm, var -37.3mm], end = [var 8.75mm, var -8mm])
+  leftReliefTop = line(start = [var 8.75mm, var -8mm], end = [var 6mm, var -8mm])
+  leftInnerFace = line(start = [var 6mm, var -8mm], end = [var 6mm, var -44mm])
+  leftBottomFace = line(start = [var 6mm, var -44mm], end = [var 0mm, var -44mm])
+  leftOuterFace = line(start = [var 0mm, var -44mm], end = [var 0mm, var 0mm])
+
+  coincident([topEdge.end, rightOuterFace.start])
+  coincident([
+    rightOuterFace.end,
+    rightBottomFace.start
+  ])
+  coincident([
+    rightBottomFace.end,
+    rightInnerFace.start
+  ])
+  coincident([
+    rightInnerFace.end,
+    rightReliefTop.start
+  ])
+  coincident([
+    rightReliefTop.end,
+    rightBeamOuterFace.start
+  ])
+  coincident([
+    rightBeamOuterFace.end,
+    rightFreeEnd.start
+  ])
+  coincident([rightFreeEnd.end, rightLeadRamp.start])
+  coincident([
+    rightLeadRamp.end,
+    rightRetainingFace.start
+  ])
+  coincident([
+    rightRetainingFace.end,
+    rightLockShelf.start
+  ])
+  coincident([
+    rightLockShelf.end,
+    rightBeamInnerFace.start
+  ])
+  coincident([
+    rightBeamInnerFace.end,
+    centerUnderside.start
+  ])
+  coincident([
+    centerUnderside.end,
+    leftBeamInnerFace.start
+  ])
+  coincident([
+    leftBeamInnerFace.end,
+    leftLockShelf.start
+  ])
+  coincident([
+    leftLockShelf.end,
+    leftRetainingFace.start
+  ])
+  coincident([
+    leftRetainingFace.end,
+    leftLeadRamp.start
+  ])
+  coincident([leftLeadRamp.end, leftFreeEnd.start])
+  coincident([
+    leftFreeEnd.end,
+    leftBeamOuterFace.start
+  ])
+  coincident([
+    leftBeamOuterFace.end,
+    leftReliefTop.start
+  ])
+  coincident([leftReliefTop.end, leftInnerFace.start])
+  coincident([
+    leftInnerFace.end,
+    leftBottomFace.start
+  ])
+  coincident([
+    leftBottomFace.end,
+    leftOuterFace.start
+  ])
+  coincident([leftOuterFace.end, topEdge.start])
+  coincident([topEdge.start, ORIGIN])
+
+  horizontal(topEdge)
+  vertical(rightOuterFace)
+  horizontal(rightBottomFace)
+  vertical(rightInnerFace)
+  horizontal(rightReliefTop)
+  vertical(rightBeamOuterFace)
+  horizontal(rightFreeEnd)
+  vertical(rightRetainingFace)
+  horizontal(rightLockShelf)
+  vertical(rightBeamInnerFace)
+  horizontal(centerUnderside)
+  vertical(leftBeamInnerFace)
+  horizontal(leftLockShelf)
+  vertical(leftRetainingFace)
+  horizontal(leftFreeEnd)
+  vertical(leftBeamOuterFace)
+  horizontal(leftReliefTop)
+  vertical(leftInnerFace)
+  horizontal(leftBottomFace)
+  vertical(leftOuterFace)
+
+  horizontalDistance([topEdge.start, topEdge.end]) == overallWidth
+  verticalDistance([
+  rightOuterFace.start,
+  rightOuterFace.end
+]) == -overallHeight
+  horizontalDistance([
+  rightBottomFace.start,
+  rightBottomFace.end
+]) == -sideArmWidth
+  verticalDistance([
+  rightInnerFace.start,
+  rightInnerFace.end
+]) == sideArmOpenLength
+  horizontalDistance([
+  rightReliefTop.start,
+  rightReliefTop.end
+]) == -reliefGap
+  verticalDistance([
+  rightBeamOuterFace.start,
+  rightBeamOuterFace.end
+]) == -beamLength
+  horizontalDistance([rightFreeEnd.start, rightFreeEnd.end]) == -beamThickness
+  horizontalDistance([rightLeadRamp.start, rightLeadRamp.end]) == -hookProjection
+  verticalDistance([rightLeadRamp.start, rightLeadRamp.end]) == leadRampRise
+  verticalDistance([
+  rightRetainingFace.start,
+  rightRetainingFace.end
+]) == hookHeight
+  horizontalDistance([
+  rightLockShelf.start,
+  rightLockShelf.end
+]) == hookProjection
+  verticalDistance([
+  rightBeamInnerFace.start,
+  rightBeamInnerFace.end
+]) == beamUpperLength
+  horizontalDistance([
+  centerUnderside.start,
+  centerUnderside.end
+]) == -centralUndersideSpan
+  verticalDistance([
+  leftBeamInnerFace.start,
+  leftBeamInnerFace.end
+]) == -beamUpperLength
+  horizontalDistance([leftLockShelf.start, leftLockShelf.end]) == hookProjection
+  verticalDistance([
+  leftRetainingFace.start,
+  leftRetainingFace.end
+]) == -hookHeight
+  horizontalDistance([leftLeadRamp.start, leftLeadRamp.end]) == -hookProjection
+  verticalDistance([leftLeadRamp.start, leftLeadRamp.end]) == -leadRampRise
+  horizontalDistance([leftFreeEnd.start, leftFreeEnd.end]) == -beamThickness
+  verticalDistance([
+  leftBeamOuterFace.start,
+  leftBeamOuterFace.end
+]) == beamLength
+  horizontalDistance([leftReliefTop.start, leftReliefTop.end]) == -reliefGap
+  verticalDistance([leftInnerFace.start, leftInnerFace.end]) == -sideArmOpenLength
+  horizontalDistance([
+  leftBottomFace.start,
+  leftBottomFace.end
+]) == -sideArmWidth
+  verticalDistance([leftOuterFace.start, leftOuterFace.end]) == overallHeight
+}
+
+snapProfileRegion = region(point = [overallWidth / 2, -topBridgeHeight / 2], sketch = snapProfileSketch)
+snapBracketBlank = extrude(snapProfileRegion, length = partDepth, symmetric = true)
+  |> translate(xyz = [-halfOverallWidth, 0mm, 0mm], global = true)
+snapProfileSketchHidden = hide(snapProfileSketch)
+
+snapBracketWithRootFillets = fillet(
+  snapBracketBlank,
+  radius = rootFilletRadius,
+  tags = [
+    edgeId(
+      snapBracketBlank,
+      closestTo = [
+        leftBeamOuterXLocal - halfOverallWidth,
+        0mm,
+        beamRootZ
+      ],
+    ),
+    edgeId(
+      snapBracketBlank,
+      closestTo = [
+        leftBeamInnerXLocal - halfOverallWidth,
+        0mm,
+        beamRootZ
+      ],
+    ),
+    edgeId(
+      snapBracketBlank,
+      closestTo = [
+        rightBeamInnerXLocal - halfOverallWidth,
+        0mm,
+        beamRootZ
+      ],
+    ),
+    edgeId(
+      snapBracketBlank,
+      closestTo = [
+        rightBeamOuterXLocal - halfOverallWidth,
+        0mm,
+        beamRootZ
+      ],
+    )
+  ],
+)
+
+snapBracket = appearance(
+  snapBracketWithRootFillets,
+  color = materialColor,
+  metalness = 0,
+  roughness = 64,
+)

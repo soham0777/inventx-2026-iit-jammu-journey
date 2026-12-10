@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Engineering Case Study &amp; Optics Simulators | InventX 2026</title>
+  <meta name="description" content="Engineering case study of Team 10's Integrated Optical Visor: N=114 rider survey stats, prior-art trade-offs, Gullstrand vertex-distance math, open Python code, and Zoo KCL cantilever study.">
+  <link rel="stylesheet" href="./styles/editorial.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary Navigation">
+      <a class="brand" href="./index.html">
+        <span>Open Field Archive · Team 10</span>
+        InventX 2026 — IIT Jammu
+      </a>
+      <ul class="nav-links">
+        <li><a href="./index.html">Overview</a></li>
+        <li><a href="./documentary.html">8-Chapter Story</a></li>
+        <li><a href="./case-study.html" aria-current="page">Engineering Case Study</a></li>
+        <li><a href="./handbook.html">Student Handbook</a></li>
+      </ul>
+    </nav>
+    <div class="disclaimer-bar">
+      <div class="wrap">
+        <strong>IP Confidentiality Notice:</strong> Teaches open physics, primary survey analytics, and material engineering without disclosing confidential claims or shared .f3d/.f3z CAD files from unpublished Indian Provisional Patent <code>202611112743</code>.
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container two-col-doc">
+    <aside class="toc-sidebar" aria-label="Case Study Contents">
+      <h4>Technical Sections</h4>
+      <ul>
+        <li><a href="#empathy-data">1. Problem &amp; N=114 Survey Data</a></li>
+        <li><a href="#prior-art">2. Benchmark vs Existing Solutions</a></li>
+        <li><a href="#architecture">3. System Constraints &amp; Materials</a></li>
+        <li><a href="#optics-calculator">4. Interactive Optical Calculator</a></li>
+        <li><a href="#simulators">5. Open Python &amp; Zoo KCL Code</a></li>
+        <li><a href="#limitations">6. Attribution &amp; Limits</a></li>
+      </ul>
+    </aside>
+
+    <div class="prose">
+      <span class="eyebrow">Systems Engineering Case Study</span>
+      <h1>Integrated Optical Visor: Optical &amp; Ergonomic Engineering Analysis</h1>
+      <p class="lead">Converting a daily ergonomic complaint across 114 commuters into vertex-compensated optics, non-invasive shell bonding, and reproducible open-source Python simulators.</p>
+
+      <section id="empathy-data">
+        <h2>1. Problem Metrics From Primary Field Research (<code>N = 114</code>) <span class="tag tag-evidence">Archive Data</span></h2>
+        <p>Between <strong>04 June and 02 July 2026</strong>, Team 10's primary rider comfort questionnaire (initiated and distributed by co-inventor <strong>Gurneet Kaur</strong>) captured <strong>114 anonymized responses</strong> (58.8% daily riders). Every downstream mechanical constraint traced back to physical interference between rigid eyeglass temples and tight helmet cheek/temple EPS padding:</p>
+        <figure class="figure-frame">
+          <img src="./assets/charts/survey-rider-challenges.png" alt="Horizontal bar charts quantifying Q5 spectacle interference (46.5% put on, 41.2% take off, 33.3% ear pain) and Q4 vision insecurity (66.7%)" loading="lazy">
+          <figcaption class="figure-caption">Anonymized aggregate statistics serialized cleanly in <code>data/survey_summary.json</code>.</figcaption>
+        </figure>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Metric Observed</th><th>Respondent Count</th><th>Share (<code>N = 114</code>)</th><th>Engineering Consequence</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Felt unsafe due to poor visibility (Q4 = Yes)</td><td>76 / 114</td><td><strong>66.7%</strong></td><td>Core problem is active road safety, not mild annoyance.</td></tr>
+              <tr><td>Difficulty putting on or removing helmet w/ glasses</td><td>53 / 47</td><td><strong>46.5% / 41.2%</strong></td><td>Must decouple temple arms from foam interference completely.</td></tr>
+              <tr><td>Pressure/pain around ears or sides of head</td><td>38 / 24</td><td><strong>33.3% / 21.1%</strong></td><td>Eliminate skull-pinching eyewear temples inside padding.</td></tr>
+              <tr><td>Spectacles fogging inside closed shell (Q3)</td><td>34 / 114</td><td><strong>29.8%</strong></td><td>Requires clean ventilation paths &amp; defogging substrate choices.</td></tr>
+              <tr><td>Night headlight glare challenge (Q3)</td><td>47 / 114</td><td><strong>41.2%</strong></td><td>Cannot rely on layered 3D-printed photopolymer glare distortions; optical-grade blanks essential.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="prior-art">
+        <h2>2. Design Space Comparison vs. Commercial Prior Art</h2>
+        <p>Before drafting Provisional Patent <code>202611112743</code>, we benchmarked five established solutions (Pinlock B.V. patents, US7798635 B1, DE10133810, modular lids, and ski/motocross goggle inserts):</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Solution Category</th><th>Intended Benefit</th><th>Unresolved Failure Mode</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Standard Glasses Under Helmet</td><td>Preserves everyday Rx off bike</td><td>Ear/temple pain (33.3%), awkward donning (46.5%), frames bend or bounce on rough tarmac.</td></tr>
+              <tr><td>Pinlock® Anti-Fog Lens</td><td>Dual-pane condensation prevention</td><td>Zero prescription power (0 D), attached directly to moving outer visor.</td></tr>
+              <tr><td>Easy-Fit Grooved Foam Helmets</td><td>Slotted channels in temple foam</td><td>Still requires threading fragile stems through helmet liner; shifts over bumps; traps fog.</td></tr>
+              <tr><td>Modular Flip-Up Helmets</td><td>Raise chin bar while donning glasses</td><td>Heavy chin hinge mechanism (45.6% cited weight priority); still squishes stems when latched.</td></tr>
+              <tr><td>Elastic Goggle Rx Inserts</td><td>Strap-suspended corrective adapter</td><td>Gasket squeeze narrows lateral FOV (~95–100°); elastic strap slips and retains tropical heat.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="architecture">
+        <h2>3. Core Architectural Constraints &amp; Material Decisions</h2>
+        <p>Following <strong>Week 4's critical jury evaluation (<code>week_4_video.docx</code>)</strong>, we codified five non-negotiable engineering boundaries:</p>
+        <ul>
+          <li><strong>Zero Shell Drilling (Non-Invasive Mounting)</strong>: Rather than weakening polycarbonate outer shells with screws or relying on visor pivot pins (<code>12:35</code> objection), evaluated <strong>3M™ VHB™ 4910/4939</strong> structural acrylic foam bonding (~15 psi wet-out application, 24–72 h cure strength build).</li>
+          <li><strong>Decoupled Viewport Plane</strong>: Positioning the Rx carrier inside the stationary helmet viewport rather than directly on the flip-up visor leaves visual correction intact when cracking the outer windshield open at signals.</li>
+          <li><strong>Vertex Distance Compensation (<code>12–15 mm → 30 mm</code>)</strong>: Modeled paraxial vergence math to calibrate diopter shifts cleanly (<code>16:54–24:40 Grade F pivot</code>).</li>
+          <li><strong>Wide Optical Corridor (<code>53 mm</code> Blank / <code>~110.4°</code> FOV)</strong>: Avoided narrow keyhole tunnel vision during lane checks.</li>
+          <li><strong>Low-Friction IPD Tracking (<code>Acetal / POM</code>) + Thermal Resistance</strong>: Rejected low-HDT PLA (<code>softens &gt;55 °C</code> inside parked summer helmets) in favor of higher-temp polymers and <strong>Acetal (<code>POM</code>)</strong> sliding mechanisms paired with silicone seals.</li>
+        </ul>
+      </section>
+
+      <section id="optics-calculator">
+        <h2>4. Optical Vertex Distance Physics &amp; Interactive Compensator</h2>
+        <p>Standard optometry prescriptions ($F_s$) are verified around a clinical vertex distance $d_s \approx 12\text{–}15\text{ mm}$. Suspending corrective lenses forward inside a helmet ($d_h \approx 25\text{–}38\text{ mm}$) alters retinal vergence. Maintaining identical corneal-plane power $F_c = \frac{F_s}{1 - d_s F_s}$ requires compensated helmet lens power:</p>
+        <p style="font-family:var(--font-mono);background:var(--bg-surface);padding:0.85rem 1rem;border-radius:6px;border:1px solid var(--border-hairline);">
+          F_h = F_c / (1 + d_h · F_c) = F_s / (1 + (d_h − d_s) · F_s) &nbsp;&nbsp; [distances in meters]
+        </p>
+
+        <figure class="figure-frame">
+          <img src="./assets/charts/vertex-distance-power-shift.png" alt="Two-panel plot showing compensated helmet lens power curve and uncompensated diopter error magnitude across -1D to -10D myopia" loading="lazy">
+          <figcaption class="figure-caption">Across mild powers (-2.0 D), uncompensated shift stays within ~0.07 D; above -4.0 D, errors grow well beyond standard ±0.25 D clinical tolerance steps.</figcaption>
+        </figure>
+
+        <!-- Progressive Enhancement Interactive Calculator -->
+        <div class="calc-panel" aria-labelledby="calc-heading">
+          <h3 id="calc-heading" style="margin-top:0;">Interactive Vertex Compensation Explorer</h3>
+          <p style="font-size:0.9rem;color:var(--ink-muted);margin-bottom:0.8rem;">Adjust prescription power and helmet insert clearance below (works progressively via JavaScript; static lookup table follows immediately below for non-JS browsing).</p>
+          <div class="calc-controls">
+            <div>
+              <label for="calc-rx">Spectacle Prescription F<sub>s</sub>: <strong id="val-rx">-5.00 D</strong></label>
+              <input id="calc-rx" type="range" min="-10" max="6" step="0.25" value="-5">
+            </div>
+            <div>
+              <label for="calc-spec-vd">Baseline Spectacle VD d<sub>s</sub>: <strong id="val-spec-vd">12 mm</strong></label>
+              <input id="calc-spec-vd" type="range" min="10" max="18" step="1" value="12">
+            </div>
+            <div>
+              <label for="calc-helmet-vd">Helmet Insert VD d<sub>h</sub>: <strong id="val-helmet-vd">30 mm</strong></label>
+              <input id="calc-helmet-vd" type="range" min="14" max="45" step="1" value="30">
+            </div>
+          </div>
+          <div class="calc-readout" aria-live="polite">
+            <div class="metric-box"><span>Corneal Equiv. F<sub>c</sub></span><strong id="res-fc">-4.72 D</strong></div>
+            <div class="metric-box"><span>Required Helmet Power F<sub>h</sub></span><strong id="res-fh">-5.49 D</strong></div>
+            <div class="metric-box"><span>Uncompensated Error</span><strong id="res-delta">0.49 D</strong></div>
+            <div class="metric-box"><span>Optical Verdict</span><strong id="res-verdict" style="font-size:0.92rem;">Compensation required (2× clinical steps off)</strong></div>
+          </div>
+        </div>
+
+        <!-- Static No-JS Fallback Verification Table -->
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Spectacle Rx <code>F_s</code> (12 mm VD)</th><th>Corneal Power <code>F_c</code></th><th>Helmet Rx <code>F_h</code> at 30 mm (+18 mm shift)</th><th>Diopter Error If Uncompensated</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>-2.00 D</td><td>-1.95 D</td><td><strong>-2.07 D</strong></td><td>0.07 D *(within ±0.25 D step)*</td></tr>
+              <tr><td>-4.00 D</td><td>-3.82 D</td><td><strong>-4.31 D</strong></td><td>0.31 D *(Compensation advised)*</td></tr>
+              <tr><td>-5.00 D</td><td>-4.72 D</td><td><strong>-5.49 D</strong></td><td>0.49 D *(~2 clinical steps off)*</td></tr>
+              <tr><td>-8.00 D</td><td>-7.30 D</td><td><strong>-9.35 D</strong></td><td><strong>1.35 D *(Severe retinal blur)*</strong></td></tr>
+              <tr><td>+4.00 D *(Hyperopia)*</td><td>+4.20 D</td><td><strong>+3.73 D</strong></td><td>0.27 D *(Over-plussed without adjust)*</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <figure class="figure-frame">
+          <img src="./assets/charts/optical-ray-fov-comparison.png" alt="Gullstrand paraxial ray trace visualization showing 53 mm lens blank at 30 mm vertex distance focusing onto 25.5 mm myopic retina" loading="lazy">
+          <figcaption class="figure-caption"><strong>Gullstrand Paraxial Ray Model:</strong> Confirming a <code>53 mm</code> aperture maintains <code>~110.4°</code> horizontal FOV coverage at <code>30 mm</code> vertex distance without boundary vignetting.</figcaption>
+        </figure>
+      </section>
+
+      <section id="simulators">
+        <h2>5. Open-Source Simulation &amp; Parametric CAD Repository (MIT)</h2>
+        <ul>
+          <li><code>src/optical-simulators/one_lens_simulator.py</code> — Interactive Gullstrand schematic eye (R_cornea = 7.8 mm, n_cornea = 1.376) with live Matplotlib sliders for vertex distance, power, aperture, myopia/hyperopia presets ([1/2/3]), chromatic dispersion ([C]), and spherical aberration ([P]).</li>
+          <li><code>src/optical-simulators/two_lens_simulator.py</code> — Extended multi-lens &amp; progressive add-power ray-transfer workbench (767 lines).</li>
+          <li><code>src/optical-simulators/vertex_distance_calculator.py</code> — Preserved Week 5 CLI compensation table script (<code>with explicit sign-convention pedagogy note documented in src/optical-simulators/README.md</code>).</li>
+          <li><code>src/optical-simulators/export_publication_plots.py</code> — Headless script reproducing the static SVG/PNG plots displayed on this page.</li>
+          <li><code>src/cad-cantilever-concept/dual_cantilever_bracket.kcl</code> — Generic 56 × 44 × 14 mm dual-cantilever snap-fit locking bracket geometry written in parametric Zoo KCL v2.0 (separate from confidential patent tooling).</li>
+        </ul>
+      </section>
+
+      <section id="limitations">
+        <h2>6. Team Attribution &amp; Honest Technical Limitations</h2>
+        <p><strong>Attribution:</strong> User survey architecture (<code>N=114</code>) led by <strong>Gurneet Kaur</strong>; mechanical CAD collaboration, pitch scripting, &amp; helmet wear demonstrations by <strong>Kushal Singh</strong>; Python optical modeling, SLA material inquiry, clinic visit, &amp; twilight road rides by <strong>Soham Kadu</strong>; Provisional Patent <code>202611112743</code> jointly held across all three co-inventors.</p>
+        <p><strong>Remaining Engineering Hurdles for Next Iterations:</strong></p>
+        <ol>
+          <li>Holding rotational axis alignment below <code>±2°</code> under bump vibration for cylindrical astigmatic prescriptions.</li>
+          <li>Dust/sweat endurance testing on linear adjustment tracks across <code>1,000+ km</code> commuting cycles.</li>
+          <li>Impact certification compatibility evaluation against full <code>BIS IS 4151</code> / <code>ECE 22.06</code> sled drop protocols before any retail deployment.</li>
+        </ol>
+        <p><a class="btn btn-primary" href="./handbook.html">Explore the Future Student Handbook &rarr;</a></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div><strong>InventX 2026 — Engineering Case Study</strong> · Simulation code MIT licensed by Soham Prabhakar Kadu.</div>
+      <div><a href="./index.html">Overview</a> · <a href="./documentary.html">8-Chapter Story</a> · <a href="./handbook.html">Student Handbook</a></div>
+    </div>
+  </footer>
+
+  <script src="./scripts/site.js" defer></script>
+</body>
+</html>

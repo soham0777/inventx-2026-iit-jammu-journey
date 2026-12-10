@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 700" width="100%" role="img" aria-labelledby="lb-title lb-desc">
+  <title id="lb-title">Lotus Blossom Exploration Grid for Helmet Rider Vision</title>
+  <desc id="lb-desc">Nine-cell Lotus Blossom ideation diagram expanding from a central problem into eight design, optical, safety, and usability pillars.</desc>
+  <rect width="1120" height="700" fill="#faf7f2" rx="12"/>
+  <text x="48" y="44" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#14213d">Lotus Blossom Creativity Grid: Deconstructing the Helmet-Vision Problem</text>
+  <text x="48" y="66" font-family="system-ui, sans-serif" font-size="13" fill="#475569">Design-thinking expansion model applied to break a vague complaint ("helmets hurt my glasses") into 8 decoupled engineering themes</text>
+
+  <!-- Helper style 3x3 clusters centered at grid (3 columns x 3 rows of mini-3x3 clusters -> clean 3x3 primary petal + 8 outer petals) -->
+  <!-- Draw 9 cards arranged cleanly in 3x3 layout with spokes -->
+  <!-- Card coords: cols x=50, 405, 760; rows y=96, 294, 492; width=310, height=176 -->
+
+  <!-- Central Seed -->
+  <rect x="405" y="294" width="310" height="176" rx="12" fill="#14213d" stroke="#b45309" stroke-width="3"/>
+  <text x="560" y="330" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" fill="#fbbf24">CORE CHALLENGE SEED</text>
+  <text x="560" y="362" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#ffffff">Prescription Vision Inside</text>
+  <text x="560" y="386" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#ffffff">Full-Face Helmets</text>
+  <text x="560" y="422" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">Decouple refractive correction from</text>
+  <text x="560" y="440" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">eyeglass frames &amp; ear pressure</text>
+
+  <!-- Petal 1: Ergonomics -->
+  <rect x="50" y="96" width="310" height="176" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <text x="70" y="124" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#0f766e">1. TEMPLE &amp; EAR ERGONOMICS</text>
+  <text x="70" y="152" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Eliminate spectacle temple arms (0 ear pain)</text>
+  <text x="70" y="176" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Solve 46.5% put-on &amp; 41.2% take-off snag</text>
+  <text x="70" y="200" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Prevent frame displacement over bumps</text>
+  <text x="70" y="224" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• No cheek-pad foam permanent cutouts</text>
+
+  <!-- Petal 2: Optical Physics -->
+  <rect x="405" y="96" width="310" height="176" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="425" y="124" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#1d4ed8">2. VERTEX DISTANCE OPTICS</text>
+  <text x="425" y="152" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Compensate Rx as VD moves 12–15 -> 30 mm</text>
+  <text x="425" y="176" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• F_h = F_s / (1 + Δd · F_s) vergence math</text>
+  <text x="425" y="200" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Validate with clinical trial lens frames</text>
+  <text x="425" y="224" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Support spherical, cylindrical &amp; progressive</text>
+
+  <!-- Petal 3: Field of View -->
+  <rect x="760" y="96" width="310" height="176" rx="10" fill="#ffffff" stroke="#0369a1" stroke-width="2"/>
+  <text x="780" y="124" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#0369a1">3. FIELD OF VIEW &amp; IPD FIT</text>
+  <text x="780" y="152" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Avoid tunnel-vision from distant small lenses</text>
+  <text x="780" y="176" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Python model: 53 mm blank -> 110.4° horiz. FOV</text>
+  <text x="780" y="200" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Adjustable interpupillary distance (IPD)</text>
+  <text x="780" y="224" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Accommodate diverse facial bridge geometry</text>
+
+  <!-- Petal 4: Helmet Structural Safety -->
+  <rect x="50" y="294" width="310" height="176" rx="10" fill="#ffffff" stroke="#be123c" stroke-width="2"/>
+  <text x="70" y="322" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#be123c">4. CRASH &amp; SHELL INTEGRITY</text>
+  <text x="70" y="350" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• ZERO drilling of outer polycarbonate shell</text>
+  <text x="70" y="374" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Preserve impact-absorbing EPS foam liner</text>
+  <text x="70" y="398" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Keep weight low (45.6% rider priority)</text>
+  <text x="70" y="422" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Eliminate sharp projectiles near face</text>
+
+  <!-- Petal 5: Non-Invasive Mounting -->
+  <rect x="760" y="294" width="310" height="176" rx="10" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+  <text x="780" y="322" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#b45309">5. RETROFIT ATTACHMENT</text>
+  <text x="780" y="350" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Replaced v1 Pinlock visor pins in Wk 4 pivot</text>
+  <text x="780" y="374" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Specified 3M VHB 4910 (~15 psi prep)</text>
+  <text x="780" y="398" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Decouple insert motion from outer visor flip</text>
+  <text x="780" y="422" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Fit across standard full-face viewport widths</text>
+
+  <!-- Petal 6: Fog & Thermal Airflow -->
+  <rect x="50" y="492" width="310" height="176" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <text x="70" y="520" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#0f766e">6. ANTI-FOG &amp; VENTILATION</text>
+  <text x="70" y="548" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• 29.8% report fogging during rain/winters</text>
+  <text x="70" y="572" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Breath-deflection perimeter clearance</text>
+  <text x="70" y="596" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Material study: polycarbonate anti-fog coatings</text>
+  <text x="70" y="620" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Maintain unobstructed chin-vent airflow</text>
+
+  <!-- Petal 7: Off-Bike Usability -->
+  <rect x="405" y="492" width="310" height="176" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+  <text x="425" y="520" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#334155">7. DETACHABILITY &amp; LENS SWAP</text>
+  <text x="425" y="548" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Addressed Wk 4 Grade D- convenience critique</text>
+  <text x="425" y="572" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Tool-free snap-in / click-out insert frame</text>
+  <text x="425" y="596" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Easy cleaning after dusty Indian commutes</text>
+  <text x="425" y="620" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Multi-rider shareable via cartridge swap</text>
+
+  <!-- Petal 8: Weather, Glare & Legal -->
+  <rect x="760" y="492" width="310" height="176" rx="10" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+  <text x="780" y="520" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#b45309">8. PRIOR ART &amp; NIGHT GLARE</text>
+  <text x="780" y="548" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Analyzed 10+ Pinlock &amp; US7798635 patents</text>
+  <text x="780" y="572" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Responded to 41.2% night-glare complaints</text>
+  <text x="780" y="596" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Designed around §103 obviousness traps</text>
+  <text x="780" y="620" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">• Led to Provisional Patent 202611112743</text>
+</svg>
