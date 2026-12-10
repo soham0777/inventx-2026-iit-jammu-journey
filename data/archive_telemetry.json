@@ -1,0 +1,250 @@
+{
+  "remote_sources_crawled": {
+    "total_items_discovered": 17462,
+    "remote_files": 16852,
+    "remote_folders": 610,
+    "remote_volume_gb": 1341.21,
+    "curated_transfers_verified_errors": 0
+  },
+  "private_vault_summary": {
+    "total_local_files": 1604,
+    "indexed_inventory_rows": 1596,
+    "sha256_integrity_match_pct": 100.0,
+    "unique_multimedia_processed": 410,
+    "deduplicated_photos_and_visuals": 326,
+    "av_transcripts_logged": 22,
+    "programme_emails_archived_privately": 118,
+    "documented_people_entries": 47,
+    "forensic_calibration_notes": [
+      "Canon EOS 5D body clock -63 day EXIF offset detected & calibrated across Sanasar (2026-04-11 -> 2026-06-13), Devi Pind (2026-04-25 -> 2026-06-27), and Finale (2026-05-08 -> 2026-07-10).",
+      "Upstream cameraman Drive folders EVALUATION FEED BACK VIDEO EDITED uploaded .m4v clips only for Teams 1-5; Team 10 Week 4 critique preserved verbatim in 26:03 transcript record.",
+      "Zero-byte placeholder vertex_distance_sim.py preserved untouched alongside 4 working optical simulators (1,958 to 34,598 bytes)."
+    ]
+  },
+  "category_distribution": [
+    {
+      "category": "01_ORIGINAL_SOURCE_FILES",
+      "count": 455
+    },
+    {
+      "category": "Generated UI / Thumbnail",
+      "count": 382
+    },
+    {
+      "category": "10_PHOTOGRAPHS",
+      "count": 270
+    },
+    {
+      "category": "13_GMAIL_COMMUNICATION",
+      "count": 167
+    },
+    {
+      "category": "06_RESEARCH_AND_INNOVATION",
+      "count": 77
+    },
+    {
+      "category": "Generated Derivative (Preview/Transcript)",
+      "count": 44
+    },
+    {
+      "category": "04_TEAM_AND_PEOPLE",
+      "count": 42
+    },
+    {
+      "category": "07_ENGINEERING_AND_PROTOTYPING",
+      "count": 37
+    },
+    {
+      "category": "Derived Presentation/CAD Visual",
+      "count": 19
+    },
+    {
+      "category": "11_VIDEOS_AND_AUDIO",
+      "count": 19
+    },
+    {
+      "category": "03_TRAVEL_AND_ARRIVAL",
+      "count": 18
+    },
+    {
+      "category": "17_PRIVATE_RECORDS",
+      "count": 17
+    },
+    {
+      "category": "09_PRESENTATIONS_AND_SUBMISSIONS",
+      "count": 11
+    },
+    {
+      "category": "02_PROGRAM_AND_SELECTION",
+      "count": 10
+    },
+    {
+      "category": "15_MASTER_TIMELINE",
+      "count": 7
+    },
+    {
+      "category": "05_DESIGN_THINKING_AND_EMPATHY",
+      "count": 5
+    },
+    {
+      "category": "08_MENTORS_AND_EVALUATIONS",
+      "count": 5
+    },
+    {
+      "category": "00_START_HERE",
+      "count": 4
+    },
+    {
+      "category": "14_PERSONAL_MEMORIES",
+      "count": 4
+    },
+    {
+      "category": "12_CERTIFICATES_AND_RECOGNITION",
+      "count": 3
+    }
+  ],
+  "file_type_distribution": [
+    {
+      "ext": "jpg",
+      "count": 1032
+    },
+    {
+      "ext": "eml",
+      "count": 116
+    },
+    {
+      "ext": "pdf",
+      "count": 93
+    },
+    {
+      "ext": "json",
+      "count": 67
+    },
+    {
+      "ext": "docx",
+      "count": 54
+    },
+    {
+      "ext": "png",
+      "count": 36
+    },
+    {
+      "ext": "md",
+      "count": 35
+    },
+    {
+      "ext": "txt",
+      "count": 26
+    },
+    {
+      "ext": "mov",
+      "count": 20
+    },
+    {
+      "ext": "mp4",
+      "count": 20
+    },
+    {
+      "ext": "stl",
+      "count": 18
+    },
+    {
+      "ext": "py",
+      "count": 14
+    }
+  ],
+  "presentation_deck_evolution": [
+    {
+      "version": "Gen 1 Early Pitch",
+      "date": "Early Jun 2026",
+      "slides": 7,
+      "tagline": "Clear Vision. Perfect Fit. Zero Friction.",
+      "architecture": "Pinlock-pinned elliptical insert + rubber gasket slots"
+    },
+    {
+      "version": "Mid-Program Scripted Pitch",
+      "date": "19 Jun 2026",
+      "slides": 10,
+      "tagline": "Focus on Road, Not on Your Glasses",
+      "architecture": "Added 42.8% interim struggle stat, 60-70 mm IPD literature, 57.7% modular chin-fracture risk"
+    },
+    {
+      "version": "Pre-Finale Technical Deck",
+      "date": "07 Jul 2026",
+      "slides": 18,
+      "tagline": "Focus on the Road, Not Your Glasses",
+      "architecture": "Post-Week-4 Pivot: Non-obviousness matrix, Helmet Lens Compensation Chart, Contact Lens environmental failures"
+    },
+    {
+      "version": "Materials & Blank Sizing Deck",
+      "date": "08-09 Jul 2026",
+      "slides": 23,
+      "tagline": "Focus on the Road, Not Your Glasses",
+      "architecture": "Added Mangalore Community Medicine citation, Lexan HP92AF / Acetal POM / Silicone spec, 12-15 mm vs 30-35 mm VD"
+    },
+    {
+      "version": "Grand Finale Master Deck",
+      "date": "09-10 Jul 2026",
+      "slides": 25,
+      "tagline": "Focus on the Road, Not Your Glasses",
+      "architecture": "59 embedded visual assets, CAD animations, Gomti dusk road-test POV & real-world validation"
+    }
+  ],
+  "day1_orientation_stl_telemetry": [
+    {
+      "file": "Spoon+v4 / 2Spoon+v4.stl",
+      "timestamp_ist": "2026-05-30 12:44",
+      "triangles": 11020,
+      "bbox_mm": [
+        32.44,
+        12.22,
+        196.33
+      ],
+      "context": "Orientation Day rapid-print test #1 (2.5h after 10 AM kickoff)"
+    },
+    {
+      "file": "bowl-holder-male/female.stl",
+      "timestamp_ist": "2026-05-30 12:58",
+      "triangles": 1868,
+      "bbox_mm": [
+        242.48,
+        229.0,
+        19.98
+      ],
+      "context": "Hinged two-part rapid-prototyping print #2"
+    },
+    {
+      "file": "buckle_32mm.stl",
+      "timestamp_ist": "2026-05-30 13:19",
+      "triangles": 3792,
+      "bbox_mm": [
+        21.0,
+        37.0,
+        4.0
+      ],
+      "context": "Snap-fit buckle tolerance print #3"
+    },
+    {
+      "file": "clip.stl",
+      "timestamp_ist": "2026-05-30 13:36",
+      "triangles": 10766,
+      "bbox_mm": [
+        18.45,
+        35.17,
+        3.9
+      ],
+      "context": "Compliant spring clip geometry print #4"
+    },
+    {
+      "file": "dual_cantilever_bracket.kcl",
+      "timestamp_ist": "Week 4-5 CAD",
+      "triangles": 0,
+      "bbox_mm": [
+        56.0,
+        44.0,
+        14.0
+      ],
+      "context": "Parametric Zoo KCL v2.0 dual-cantilever locking study (1.0 mm root fillets)"
+    }
+  ]
+}

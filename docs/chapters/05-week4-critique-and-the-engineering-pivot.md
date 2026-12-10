@@ -1,39 +1,50 @@
-# Chapter 5 — The Week 4 Evaluation Crisis: "Grade F" & Turning Critique Into Architecture (`23 – 28 Jun 2026`)
+# Chapter 5 — The Week 4 Evaluation Crisis: Minute-by-Minute 26-Minute Jury Autopsy (`23 – 28 Jun 2026`)
 
-> **Provenance**: `[Archive Evidence]` — All critique topics, timestamps (`12:03`, `12:35`, `14:21`, `16:54`, `20:37`, `24:40`), and turning-point engineering pivots are traced directly to Team 10's documented 26-minute Week 4 evaluation Q&A record (`week_4_video.docx`).
+> **Provenance**: `[Archive Evidence]` — Reconstructed directly from Team 10's complete 26-minute Week 4 evaluation Q&A record (`week_4_video.docx` & [`data/week4_evaluation_autopsy.json`](../../data/week4_evaluation_autopsy.json)), preserving all 10 graded dimensions (`Grades F to B+`), technical contradictions caught on stage, and the architectural pivot that produced Provisional Patent `202611112743`.
 
 ![Week 4 Evaluation Critique to Engineering Pivot](../assets/diagrams/week4-pivot-engineering-flow.svg)
-*Mapping each critical objection raised during Week 4 jury review (`23–25 June 2026`) straight into the technical subsystem changes enacted during Weeks 5 and 6.*
 
 ---
 
-## 1. Twenty-Six Minutes That Saved Our Project
+## 1. What We Walked In With: Generation 1's Hidden Contradictions
 
-If there is one universal truth about InventX, it is that **polite applause never sharpens an invention — tough cross-examination in Week 4 does.**
+Walking into Week 4 reviews (`23 & 25 June 2026`), Team 10 pitched an early **Pinlock-pinned elliptical insert** (*"Clear Vision. Perfect Fit. Zero Friction."*), backed by early sketches that still showed mechanical visor pins or stainless-steel attachment fasteners:
 
-During Week 4 evaluations (`23 & 25 June 2026`), reviewers examined Team 10's early Pinlock-dependent mount and took apart five glaring flaws one after another (`[Archive Evidence]`):
-
-1. **Weak Gravity / Clip Resting (`12:03`)**: Judges asked bluntly *"How is it going to rest?"* against vibrations and bump loads on Indian roads. Gravity friction or flimsy clips would chatter loose at speed.
-2. **Safety-Critical Shell Drilling (`12:35`)**: Confronted with *"You have to drill a hole here?"* — puncturing or weakening a helmet shell/visor structural boundary instantly compromises certification safety (`Q6: Safety = 68.4%` top rider demand!).
-3. **Off-Bike Utility Gap (`14:21` — `Grade D-`)**: Even if the helmet integrates optical correction flawlessly while riding, riders still need glasses off the motorcycle! Permanent helmet-only entrapment failed practical convenience (`Grade D-`).
-4. **Vertex Distance Optical Power Failure (`16:54–24:40` — `Grade F`)**: Pushing a corrective lens **+26 to +28 mm farther from the cornea** toward the visor without compensating optical power breaks focus and collapses peripheral field of view into tunnel vision. A panelist delivered the defining sentence at **`24:40`**: ***"do not change the distance"*** — either hold clinical optical distance constant or engineer mathematical compensation!
-5. **Prior Art & Patentability Wall (`20:37` — `35 U.S.C. §103` Warning)**: Simply snapping Rx frames into a Pinlock pin or gluing an insert inside a shield looked far too obvious over `US7798635 B1` and commercial goggle inserts.
+| Rejected Generation 1 Exploded Concept (`Weeks 1–3`) | Rejected 2D Piece-List Drawing (`Item 4: Fasteners`) |
+|---|---|
+| ![Abandoned Gen 1 Pinlock Concept](../assets/photos/gen1-pinlock-exploded-concept.jpg) | ![Abandoned Gen 1 Fastener Blueprint](../assets/photos/gen1-visor-fastener-blueprint.jpg) |
+| *Early elliptical Pinlock-post carrier — flips out of view whenever the rider lifts the outer visor.* | *Early 2D piece-list drawing whose fastener callout triggered the judge's `12:35` question: "You have to drill a hole here?"* |
 
 ---
 
-## 2. How We Responded Instead of Shutting Down
+## 2. Complete 10-Dimension Timestamped Jury Autopsy (`00:00 – 26:03`)
 
-Receiving a **`Grade F`** and **`Grade D-`** halfway through a six-week programme can crush a team — especially when personal exhaustion and college ERP blockers hit the exact same week.
+Most portfolios hide their worst Q&A moments. Below is the **actual unvarnished scorecard** from our Week 4 review — because understanding *why* each answer earned a `D-` or `F` is the fastest way for a future InventX team to bullet-proof their own invention:
 
-Instead, between **25 and 29 June**, Team 10 treated every objection as a formal **Engineering Requirement Spec (`Req-1` through `Req-5`)**:
+![Compound Survey Burden and Week 4 Jury Rubric](../assets/charts/survey-burden-and-week4-rubric.png)
 
-- **Requirement 1 -> Zero Helmet Drilling (`3M VHB` Spec)**: Replaced structural holes or visor hinges with high-bond industrial acrylic foam bonding (**3M VHB 4910 / 4939** family, evaluated at ~15 psi application pressure and 24–72 h bond maturation) anchoring mounts inside the viewport perimeter without weakening outer shell integrity.
-- **Requirement 2 -> Physics Simulation Before Physical Plastic**: Rather than guessing prescription shift, I built custom **Gullstrand Eye + Paraxial ABCD Ray-Transfer Simulators** (`One Lens Simulator.py`, `Two Lens Simulator.py`, `Vertex Distance Calculator.py`) to quantify power change and angular FOV mathematically (`Chapter 6`).
-- **Requirement 3 -> Decouple Outer Visor From Inner Optics**: Shifting optical mounting onto the inner viewport structural plane left the outer anti-dust/rain shield free to flip open independently at traffic stops without robbing the rider of corrective vision!
-- **Requirement 4 -> Tool-Free Detachability**: Engineered a quick-release lens carrier concept so riders could detach, clean, or swap cartridges cleanly (`Claim 9–12` direction, details omitted to preserve confidential IP).
-- **Requirement 5 -> True Non-Obvious Innovation**: Mapped `10+` published patents cleanly and designed multi-axis alignment (`IPD` + controlled vertex calibration) that surpassed simple prior visor clips, maturing into Indian Provisional Patent **`202611112743`**.
+| Timestamp | Jury Challenge / Dimension | Grade | What Went Wrong on Stage | Week 5–6 Engineering Fix |
+|---|---|:---:|---|---|
+| **`04:09 – 05:38`** | **Indian Helmet Market & Pinlock Universality** | **`C+`** | Claimed *"every helmet has a Pinlock."* Judges immediately countered that budget Indian commuter helmets (`< ₹1,500`) lack Pinlock pins, and pin spans vary (`180–240 mm`). | Abandoned Pinlock posts completely; moved to universal non-invasive `3M VHB` viewport receivers. |
+| **`05:59 – 07:37`** | **Product Boundary & Optician Friction** | **`B`** | Judges couldn't tell if buyers purchased a whole helmet or an aftermarket attachment, and flagged multi-step optician edging friction. | Defined a standalone aftermarket modular kit accepting standard `53 mm` circular ophthalmic lens blanks. |
+| **`08:01 – 09:15`** | **Why "Easy-Fit" Foam Grooves Aren't Enough** | **`B+`** | Judge noted riders already wear thin-wire sunglasses inside grooved cheek pads. | Explained temple-thickness limits plus continuous nose-bridge slip under braking/potholes (`80.7%` survey friction). |
+| **`10:58 – 12:43`** | **Structural Resting & Shell Drilling** | **`D+`** | Vague `210–213 mm` verbal explanation prompted *"How is it going to rest, that's the major problem"* (`12:03`) and *"You have to drill a hole here?"* (`12:35`). | Zero drilling: specified **3M™ VHB™ 4910** acrylic foam tape (`1.5 kg / 0.5 in²` static shear for `10,000 min`) + tactile snap dock. |
+| **`13:00 – 14:29`** | **Carrying Everyday Glasses Off-Bike** | **`D-`** | Dismissively replied *"put it in your pockets, it's not that big deal"* — failing empathy for fragile daily prescription glasses. | Engineered tool-free quick-release carrier detachment + crush-safe carry workflow. |
+| **`16:04 – 19:06`** | **Vertex Distance Shift & Math Contradiction** | **`F`** | Introduced compensated Rx mid-Q&A without slides; quoted `-5.0 D → -4.4 D` at `40 mm` VD with inconsistent sign math; layman optician confusion. | Built **5 Python Gullstrand ABCD ray simulators**, derived exact $F_h = F_s / (1 + \Delta d \cdot F_s)$ tables, and calibrated at `30 mm` VD. |
+| **`20:03 – 20:46`** | **`35 U.S.C. §103` Obviousness Warning** | **`C`** | Judge suggested putting Rx lenses into built-in flip-down sun visors, warning *"if you combine these two things... your product is obvious."* | Completed 17-patent teardown; engineered stationary viewport dock + `60–70 mm` Acetal IPD rail + silicone damping (`30` claims filed). |
+| **`21:27 – 23:05`** | **Daily Ocular Switching Strain** | **`D`** | Weakly compared switching between daily glasses and helmet optics to 2-day new-spectacle adaptation. | Matched corneal-plane vergence ($F_c$) so retinal focal demand stays identical between `12 mm` glasses and `30 mm` helmet optics. |
+| **`24:25 – 24:40`** | ***"Do Not Change the Distance"* & FOV Baseline** | **`C+`** | Quoted `"61.2% vs 40% FOV"` (`US7798635`) without defining angular perimetry baseline; judge delivered key advice: ***"do not change the distance."*** | Replaced vague `%` claim with exact angular perimetry: **`53 mm` circular blank = `110.4°` horizontal FOV** (`≥105°` ECE threshold). |
+| **`25:13 – 26:03`** | **Silicone Gasket Thickness & Bump Retention** | **`B+`** | Explained compliant silicone groove elasticity cleanly, though road bump testing wasn't filmed yet. | Validated across **10 twilight motorcycle road-test runs** outside Gomti academic block (`09 Jul 2026`). |
 
-> **Honest Lesson for Next Cohorts (`[Student Guidance]`)**: Never defend an early sketch out of pride during Week 4 reviews. A panelist tearing apart your prototype on Day 24 is literally handing you the blueprint of a non-obvious patent and a working Week 6 machine!
+---
+
+## 3. Three Rules Future Cohorts Should Steal From Our Worst Day
+
+`[Student Guidance]`
+
+1. **Never Dismiss a User Inconvenience on Stage (`14:21 Grade D-`)**: The moment you say *"users can just put fragile glasses in their jeans pocket, it's not a big deal,"* you signal to jurors that you fell in love with your CAD model and stopped caring about the human user.
+2. **Never Quote Unverified Back-of-Envelope Numbers (`16:04 Grade F` & `05:30 Grade C+`)**: Saying *"every helmet has Pinlock"* or quoting an unverified `-5.0 → -4.4 D` shift invites immediate technical dissection. If a number isn't backed by simulation or literature, say *"we are measuring that exact curve this week."*
+3. **Treat Harsh Week 4 Critique as Your Patent Claim Checklist**: Look at the right-hand column of our table above — every single feature that made our final **25-slide Finale Master Deck** and **Provisional Patent `202611112743`** defensible was forged directly by fixing Week 4's toughest objections!
 
 ---
 

@@ -1,0 +1,56 @@
+name: Optical Physics & Documentation Integrity CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install numerical dependencies
+        run: pip install numpy
+      - name: Run Gullstrand & Prentice optical physics unit tests
+        run: python -m unittest discover -s src/optical-simulators/tests -p "test_*.py" -v
+      - name: Verify internal Markdown/HTML links & zero PII leakage
+        run: |
+          python - << 'EOF'
+          import os, re, urllib.parse, py_compile
+          pii_email = re.compile(r"[A-Za-z0-9._%+-]+@(?:gmail\.com|dtu\.ac\.in|iitjammu\.ac\.in|coeptech\.ac\.in|makerbhavanfoundation\.org)", re.I)
+          pii_phone = re.compile(r"(?:\+91[-\s]?\d{5}[-\s]?\d{5}|\b[6-9]\d{9}\b)")
+          broken, pii = [], []
+          for root, dirs, files in os.walk("."):
+              dirs[:] = [d for d in dirs if d not in {".git", "__pycache__"}]
+              for fn in files:
+                  full = os.path.join(root, fn)
+                  ext = os.path.splitext(fn)[1].lower()
+                  if ext == ".py":
+                      py_compile.compile(full, doraise=True)
+                  if ext not in {".md", ".html", ".css", ".js", ".py", ".json", ".svg"}:
+                      continue
+                  txt = open(full, encoding="utf-8").read()
+                  for m in pii_email.finditer(txt): pii.append((full, m.group(0)))
+                  for m in pii_phone.finditer(txt):
+                      if "202611112743" not in m.group(0): pii.append((full, m.group(0)))
+                  if ext == ".md":
+                      for m in re.finditer(r"!?\[[^\]]*\]\(([^)#\s]+)(?:#[^)]*)?\)", txt):
+                          t = m.group(1)
+                          if t.startswith(("http://", "https://", "mailto:")): continue
+                          cand = os.path.normpath(os.path.join(os.path.dirname(full), urllib.parse.unquote(t)))
+                          if not os.path.exists(cand): broken.append((full, t))
+                  if ext == ".html":
+                      for m in re.finditer(r'(?:src|href)=["\']([^"\'#]+)(?:#[^"\']*)?["\']', txt):
+                          t = m.group(1)
+                          if t.startswith(("http://", "https://", "mailto:", "javascript:")): continue
+                          cand = os.path.normpath(os.path.join(os.path.dirname(full), t))
+                          if not os.path.exists(cand): broken.append((full, t))
+          assert not pii, f"PII leak detected: {pii}"
+          assert not broken, f"Broken relative links detected: {broken}"
+          print("All relative links, Python modules, and privacy checks passed!")
+          EOF

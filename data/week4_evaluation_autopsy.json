@@ -1,0 +1,72 @@
+[
+  {
+    "timestamp": "04:09 \u2013 05:38",
+    "topic": "Indian Helmet Market & Pinlock Universality",
+    "grade": "C+",
+    "what_went_wrong": "Claimed 'every helmet has a Pinlock'; judges immediately countered that budget/commuter Indian helmets lack Pinlock posts and pin spacing varies by model.",
+    "week6_fix": "Abandoned Pinlock posts completely; anchored universal non-invasive 3M VHB receivers directly to inner viewport rim."
+  },
+  {
+    "timestamp": "05:59 \u2013 07:37",
+    "topic": "Product Boundary & Optician Workflow",
+    "grade": "B",
+    "what_went_wrong": "Audience couldn't tell whether Team 10 sold an entire helmet or an aftermarket kit, and balked at multi-step optician lens cutting.",
+    "week6_fix": "Defined clear aftermarket modular kit + pre-calibrated 53 mm circular lens blank standard any local optician can edge."
+  },
+  {
+    "timestamp": "08:01 \u2013 09:15",
+    "topic": "Why 'Easy-Fit' Foam Grooves Fail",
+    "grade": "B+",
+    "what_went_wrong": "Judge noted riders already squeeze thin sunglasses into grooved pads.",
+    "week6_fix": "Articulated temple-thickness limits and continuous nose-bridge downward slip over potholes/braking (validated by 80.7% survey friction)."
+  },
+  {
+    "timestamp": "10:58 \u2013 12:43",
+    "topic": "Structural Resting & The Drilling Question",
+    "grade": "D+",
+    "what_went_wrong": "Vague 210\u2013213 mm verbal sketch explanation prompted 'How is it going to rest?' (12:03) and 'You have to drill a hole here?' (12:35).",
+    "week6_fix": "Eliminated fasteners/holes; specified 3M VHB 4910 acrylic foam bonding (1.5 kg / 0.5 in^2 static shear for 10,000 min) + tactile male-female dock."
+  },
+  {
+    "timestamp": "13:00 \u2013 14:29",
+    "topic": "Carrying Regular Glasses Off-Bike",
+    "grade": "D-",
+    "what_went_wrong": "Dismissively answered 'put it in your pockets, it's not that big a deal' \u2014 a major empathy blind spot for fragile eyewear.",
+    "week6_fix": "Designed tool-free quick-release monolithic carrier + protective carry workflow so off-bike transition is respected."
+  },
+  {
+    "timestamp": "16:04 \u2013 19:06",
+    "topic": "Vertex Distance Shift & Math Contradiction",
+    "grade": "F",
+    "what_went_wrong": "Introduced compensated lenses mid-Q&A without pitch slides; quoted -5.0 D -> -4.4 D at 40 mm VD without consistent sign/formula proof; layman optician barrier.",
+    "week6_fix": "Built 5 Python Gullstrand ABCD ray simulators, derived exact F_h = F_s / (1 + delta_d * F_s) compensation tables, and checked clinical trial frames (20 Jun)."
+  },
+  {
+    "timestamp": "20:03 \u2013 20:46",
+    "topic": "35 U.S.C. \u00a7103 Non-Obviousness Challenge",
+    "grade": "C",
+    "what_went_wrong": "Judge warned combining an internal flip-down sun-visor with Rx lenses looks legally obvious.",
+    "week6_fix": "Conducted 17-patent teardown and engineered load-decoupled stationary viewport dock + dual Acetal IPD rail + silicone vibration isolation (30 claims filed)."
+  },
+  {
+    "timestamp": "21:27 \u2013 23:05",
+    "topic": "Ocular Adaptation When Switching Eyewear",
+    "grade": "D",
+    "what_went_wrong": "Compared daily helmet donning to 2-day new-spectacle adaptation \u2014 ignoring repeated daily switching strain.",
+    "week6_fix": "Matched corneal-plane vergence equivalence (F_c) at calibrated 30 mm VD so retinal focal demand stays identical to 12-15 mm daily glasses."
+  },
+  {
+    "timestamp": "24:25 \u2013 24:40",
+    "topic": "'Do Not Change the Distance' & FOV Baseline",
+    "grade": "C+",
+    "what_went_wrong": "Cited '61.2% vs 40% FOV' from US7798635 without defining angular perimetry baseline; judge advised 'do not change the distance.'",
+    "week6_fix": "Replaced vague % claim with exact angular geometry: 53 mm blank at 30 mm VD = 110.4 deg horizontal FOV."
+  },
+  {
+    "timestamp": "25:13 \u2013 26:03",
+    "topic": "Silicone Gasket Diopter Thickness & Road Bumps",
+    "grade": "B+",
+    "what_went_wrong": "Hadn't yet proven bump retention outdoors on an actual motorcycle.",
+    "week6_fix": "Validated compliant medical-grade silicone groove retention across 10 live KTM Duke dusk test runs outside Gomti block on 09 Jul 2026."
+  }
+]

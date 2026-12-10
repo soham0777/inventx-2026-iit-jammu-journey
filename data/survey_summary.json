@@ -1,5 +1,5 @@
 {
-  "title": "Rider Safety and Helmet Comfort Survey (Anonymized Aggregate Statistics)",
+  "title": "Rider Safety and Helmet Comfort Survey \u2014 Complete Anonymized Aggregate & Cross-Tabulated Dataset",
   "source_attribution": "Primary user-research survey authored and distributed by Team 10 (survey lead: Gurneet Kaur) between 04 June 2026 and 02 July 2026.",
   "total_responses": 114,
   "collection_window": {
@@ -11,8 +11,52 @@
     "felt_unsafe_due_to_poor_vision_pct": 66.7,
     "any_spectacle_helmet_issue_count": 92,
     "any_spectacle_helmet_issue_pct": 80.7,
-    "mechanical_fit_or_pressure_issue_count": 80,
-    "mechanical_fit_or_pressure_issue_pct": 70.2
+    "mechanical_fit_or_pressure_issue_count": 86,
+    "mechanical_fit_or_pressure_issue_pct": 75.4,
+    "three_or_more_simultaneous_spectacle_issues_count": 53,
+    "three_or_more_simultaneous_spectacle_issues_pct": 46.5
+  },
+  "cross_tabulations": {
+    "daily_riders_total": 67,
+    "daily_riders_felt_unsafe_yes": 44,
+    "daily_riders_felt_unsafe_pct": 65.7,
+    "non_daily_riders_total": 47,
+    "non_daily_riders_felt_unsafe_yes": 32,
+    "non_daily_riders_felt_unsafe_pct": 68.1,
+    "spectacle_friction_riders_felt_unsafe_yes": 64,
+    "spectacle_friction_riders_felt_unsafe_pct": 69.6,
+    "symptom_burden_distribution": [
+      {
+        "simultaneous_issues": "0 issues / non-wearer",
+        "count": 26,
+        "pct": 22.8
+      },
+      {
+        "simultaneous_issues": "1 friction issue",
+        "count": 15,
+        "pct": 13.2
+      },
+      {
+        "simultaneous_issues": "2 simultaneous issues",
+        "count": 20,
+        "pct": 17.5
+      },
+      {
+        "simultaneous_issues": "3 simultaneous issues",
+        "count": 23,
+        "pct": 20.2
+      },
+      {
+        "simultaneous_issues": "4 simultaneous issues",
+        "count": 12,
+        "pct": 10.5
+      },
+      {
+        "simultaneous_issues": "5+ simultaneous issues",
+        "count": 18,
+        "pct": 15.8
+      }
+    ]
   },
   "age_groups": [
     {

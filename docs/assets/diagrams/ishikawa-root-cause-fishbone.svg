@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 560" width="100%" role="img" aria-labelledby="ish-title ish-desc">
+  <title id="ish-title">Ishikawa Root-Cause Fishbone Analysis: Spectacle-Helmet Incompatibility</title>
+  <desc id="ish-desc">Six-branch engineering root-cause diagram linking Biomechanics, Ophthalmic Physics, Thermodynamics, Crash Integrity, Ecosystem Fragmentation, and Indian Road Environment to 66.7 percent rider visual risk.</desc>
+  <rect width="1160" height="560" rx="12" fill="#faf7f2"/>
+  <text x="44" y="42" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#14213d">Ishikawa (Fishbone) Root-Cause Engineering Analysis</text>
+  <text x="44" y="64" font-family="system-ui, sans-serif" font-size="13" fill="#475569">Synthesizing primary rider data (N = 114), clinical trial-frame inspection, and 7 peer-reviewed studies into decoupled physical causes</text>
+
+  <!-- Main Spine -->
+  <line x1="60" y1="295" x2="915" y2="295" stroke="#14213d" stroke-width="4"/>
+  <polygon points="910,285 932,295 910,305" fill="#14213d"/>
+
+  <!-- Effect Head Box -->
+  <rect x="934" y="232" width="194" height="126" rx="10" fill="#9f1239" stroke="#881337" stroke-width="2"/>
+  <text x="1031" y="264" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="bold" fill="#fecdd3">CORE FAILURE EFFECT</text>
+  <text x="1031" y="290" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#ffffff">66.7% Unsafe Vision</text>
+  <text x="1031" y="312" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#fde047">&amp; 80.7% Fit Friction</text>
+  <text x="1031" y="338" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#ffe4e6">Up to 57% Helmet Avoidance</text>
+
+  <!-- Top 3 Bones -->
+  <line x1="180" y1="110" x2="275" y2="295" stroke="#0369a1" stroke-width="2.5"/>
+  <rect x="64" y="86" width="235" height="32" rx="6" fill="#0369a1"/>
+  <text x="181" y="107" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="bold" fill="#ffffff">1. CRANIAL BIOMECHANICS</text>
+  <g font-family="system-ui, sans-serif" font-size="11.3" fill="#1e293b">
+    <text x="70" y="142">• Temple clamping force pain (Du 2024, p&lt;0.01)</text>
+    <text x="78" y="166">• 33.3% ear pain · 21.1% lateral skull squeeze</text>
+    <text x="86" y="190">• 46.5% put-on snag · 41.2% take-off snag</text>
+    <text x="94" y="214">• Wide temples cut temporal VF by 33% (EDT)</text>
+  </g>
+
+  <line x1="470" y1="110" x2="565" y2="295" stroke="#1d4ed8" stroke-width="2.5"/>
+  <rect x="352" y="86" width="238" height="32" rx="6" fill="#1d4ed8"/>
+  <text x="471" y="107" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="bold" fill="#ffffff">2. OPHTHALMIC PHYSICS</text>
+  <g font-family="system-ui, sans-serif" font-size="11.3" fill="#1e293b">
+    <text x="358" y="142">• Vertex shift 12 mm → 35 mm alters vergence</text>
+    <text x="366" y="166">• Prentice's Rule prism Δ = c·F on IPD mismatch</text>
+    <text x="374" y="190">• Indian IPD spread 60–70 mm (fixed mounts fail)</text>
+    <text x="382" y="214">• Minification M = 1/(1−dF) tunnel-vision risk</text>
+  </g>
+
+  <line x1="760" y1="110" x2="845" y2="295" stroke="#0f766e" stroke-width="2.5"/>
+  <rect x="642" y="86" width="242" height="32" rx="6" fill="#0f766e"/>
+  <text x="763" y="107" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="bold" fill="#ffffff">3. MICROCLIMATE &amp; FOGGING</text>
+  <g font-family="system-ui, sans-serif" font-size="11.3" fill="#1e293b">
+    <text x="648" y="142">• 72% youth spectacle fogging (Mangalore N=118)</text>
+    <text x="656" y="166">• 29.8% visor+glasses condensation in commute</text>
+    <text x="664" y="190">• Pinlock seals visor only — not inner glasses</text>
+    <text x="672" y="214">• Exhaled CO₂ &amp; sweat stagnant at 12 mm gap</text>
+  </g>
+
+  <!-- Bottom 3 Bones -->
+  <line x1="180" y1="480" x2="275" y2="295" stroke="#be123c" stroke-width="2.5"/>
+  <rect x="64" y="472" width="235" height="32" rx="6" fill="#be123c"/>
+  <text x="181" y="493" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="bold" fill="#ffffff">4. SHELL CRASH INTEGRITY</text>
+  <g font-family="system-ui, sans-serif" font-size="11.3" fill="#1e293b">
+    <text x="94" y="384">• Zero drilling of PC shell or EPS crush liner</text>
+    <text x="86" y="408">• Rigid frames near orbit risk crash laceration</text>
+    <text x="78" y="432">• Modular flip-up chin latch 57.7% failure cite</text>
+    <text x="70" y="456">• BIS IS 4151 / ECE 22.06 / DOT load routing</text>
+  </g>
+
+  <line x1="470" y1="480" x2="565" y2="295" stroke="#b45309" stroke-width="2.5"/>
+  <rect x="352" y="472" width="238" height="32" rx="6" fill="#b45309"/>
+  <text x="471" y="493" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="bold" fill="#ffffff">5. ECOSYSTEM FRAGMENTATION</text>
+  <g font-family="system-ui, sans-serif" font-size="11.3" fill="#1e293b">
+    <text x="382" y="384">• Pinlock post span varies 180–240 mm by model</text>
+    <text x="374" y="408">• Indian budget lids lack Pinlock pins entirely</text>
+    <text x="366" y="432">• Visor-glued lenses (US7798635) flip out of view</text>
+    <text x="358" y="456">• ISO 8624 Boxing lacks universal S/M/L frames</text>
+  </g>
+
+  <line x1="760" y1="480" x2="845" y2="295" stroke="#334155" stroke-width="2.5"/>
+  <rect x="642" y="472" width="242" height="32" rx="6" fill="#334155"/>
+  <text x="763" y="493" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="bold" fill="#ffffff">6. INDIAN ROAD ENVIRONMENT</text>
+  <g font-family="system-ui, sans-serif" font-size="11.3" fill="#1e293b">
+    <text x="672" y="384">• 62.3% rain, wind &amp; dust fouling (Survey Q3)</text>
+    <text x="664" y="408">• 41.2% oncoming high-beam glare (no rough SLA)</text>
+    <text x="656" y="432">• Pothole vibration shifts nose-pad frames</text>
+    <text x="648" y="456">• Parked summer helmet heat &gt;55°C warps PLA</text>
+  </g>
+</svg>

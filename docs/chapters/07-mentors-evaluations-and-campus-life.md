@@ -1,51 +1,45 @@
-# Chapter 7 — Mentors, Evaluations & Human Moments Across Six Weeks (`Jun – Jul 2026`)
+# Chapter 7 — Socratic Mentors, Forensic Archive Care & Himalayan Breathers (`Jun – Jul 2026`)
 
-> **Provenance**: `[Archive Evidence]` & `[Personal Experience]` — Respecting private correspondence confidentiality (`docs/reference/SOURCE_TO_PUBLIC_MAPPING.md`), faculty interactions are documented chronologically without disclosing private email addresses or verbatim private email replies from faculty inboxes.
+> **Provenance**: `[Archive Evidence]` & `[Personal Experience]` — Faculty mentoring philosophy corroborated across personal reflections and program pedagogical observations; excursion photographs forensically calibrated for a `-63 day` Canon camera body clock offset.
 
 ---
 
-## 1. Mentors Who Asked Questions Instead of Handing Out Solutions
+## 1. Why InventX Mentors Refuse to Hand Out Direct Answers
 
-One of the sharpest cultural adjustments inside InventX is how faculty mentors interact with student teams. When you walk into an electronics club at college, you often hope a senior hands you the exact schematic fix. At IIT Jammu, mentors rarely rescued us like that.
+Across Indian engineering colleges, traditional lab instruction is often *answer-first*: a student gets stuck, and an instructor points out the fix. InventX deliberately flips faculty into **Socratic facilitators** (`[Archive Evidence]`):
+
+- Mentors ask probing questions (*"How does load route during deceleration?"*, *"What happens to effective diopter power at 35 mm?"*, *"Why isn't this obvious over US 7,798,635?"*) rather than handing out ready-made schematics.
+- Program-wide faculty observations independently identified two decisive predictors of team growth: **(1) Socratic questioning without spoon-feeding**, and **(2) justifying every geometry change with primary user data and quantitative physics rather than feature bloat**.
 
 ### `[Verbatim Personal Excerpt — Soham Kadu, 21 July 2026]`
 
 > *"Mentors guided us with questions and insights instead of direct answers. Initially it felt difficult, but later I understood why. Inventors are not expected to receive solutions; they are expected to discover them. That mindset is one of the greatest lessons I am taking back with me."*
 
-Key educators documented across Team 10's IIT Jammu experience (`[Archive Evidence]`):
-
-- **Prof. Navneet Kumar** (*Faculty Mentor & Socratic Guide, IIT Jammu*) — Connected early in **Week 1 (`5 June 2026`)** and challenged us throughout the six weeks with sharp first-principles questions (*"how things actually work"*) that pushed us toward user-validated clarity (*People $\rightarrow$ Proposal $\rightarrow$ Prototype $\rightarrow$ Product* design discipline `[Student Guidance]`).
-- **Dr. Ankit Dubey** (*Associate Professor, Electrical Engineering, IIT Jammu*) — Provided ongoing programme guidance, supported post-Finale administrative/campus coordination, and later managed Indian Provisional Patent coordination for the IIT Jammu cohort cleanly through filing!
-- **Dr. Ankit Kathuria** (*Assistant Professor, Civil Engineering, IIT Jammu*) — Mentored Cohort teams across problem framing, structural evaluation feedback, and co-signed official recommendation records documenting ideation, prototyping, and teamwork performance.
-- **Prof. Sujit Ghunage** (*Visiting Program Mentor, COEP Tech*) — Shared manufacturing and product-development perspectives during design reviews.
-- **MBF Coordinators (`Priyanka Manhas`, `Yogesh Chettiyar` & team)** — Coordinated residential logistics, survey checkpoints (`Pre-Program`, `Mid-Program`, `End-Program`), Finale scheduling, Gala Dinner, and post-programme student outreach.
-
----
-
-## 2. The Twice-Weekly Review Rhythm
-
-Unlike hackathons where teams coast silently for 36 hours and pitch once, **InventX ran twice-weekly review checkpoints** (`Tuesdays & Thursdays` across **Weeks 2, 3, 4, and 5** — `9, 11, 16, 18, 23, 25, 30 June`, `2 July`, culminating at Finale `10 July 2026` `[Archive Evidence]`):
-
-| Week | Focus & Shift | What Kept Teams Alive |
-|---|---|---|
-| **Week 1** | Icebreakers (*Unnecessary Inventions*), domain & team formation | Dropping awkwardness fast; experimenting shamelessly with rough props |
-| **Week 2** | Problem empathy, prior-art searches, clear resin sourcing, Sanasar trip | Leaving campus comfort zone early to map what already exists |
-| **Week 3** | Primary 114-rider survey live, Jammu eye hospital visit, Mid-Program survey | Replacing opinion debates with quantified field data |
-| **Week 4** | Brutal review (`Grade F` Vertex Distance pivot), Devi Pind trek | Separating personal ego from prototype critique |
-| **Week 5** | Python simulators, optical specs, Fusion/Zoo CAD, full 30-claim patent draft | Converting critique directly into mathematical & engineering specs |
-| **Week 6** | Studio green-cloth validation, evening motorbike tests, Finale pitch & Form 1 | Testing on a real two-wheeler before facing the Finale jury |
+Key mentors and coordinators documented across our IIT Jammu journey (`[Archive Evidence]`):
+- **Prof. Navneet Kumar** (*Faculty Mentor & Socratic Guide, IIT Jammu*) — Connected in Week 1 (`5 June 2026`) and anchored our iterative discipline (*People → Proposal → Prototype → Product*).
+- **Dr. Ankit Dubey** (*Associate Professor, Electrical Engineering, IIT Jammu*) — Guided technical milestones, assisted post-Finale campus formalities, and coordinated cohort provisional patent filings through Indian Patent Office submission (`20–21 Sep 2026`).
+- **Dr. Ankit Kathuria** (*Assistant Professor, Civil Engineering, IIT Jammu*) — Mentored problem framing and evaluation checkpoints; co-signed official IIT Jammu InventX recommendation records with Dr. Dubey.
+- **Prof. Sujit Ghunage** (*Visiting Mentor, COEP Tech*) — Shared manufacturing and industrial product-design perspectives.
+- **Maker Bhavan Foundation Team (`Priyanka Manhas`, `Yogesh Chettiyar` & coordinators)** — Orchestrated residential operations, Pre/Mid/End-Program surveys, excursions, Finale booths, and post-program Tinkerers' Lab mobilization.
 
 ---
 
-## 3. Himalayan Breathers Between Intense Sprints
+## 2. Stepping Into the Himalayas: Sanasar (`13 Jun`) & Devi Pind (`27 Jun`)
 
-Six weeks of twice-weekly jury critiques and midnight CAD sessions would burn out anyone without moments to breathe together as peers (`[Archive Evidence]`):
+Cognitive load inside a six-week residential makerspace is real. Twice during the summer, stepping out of the fabrication lab into the Jammu & Kashmir mountains reset our energy right when burnout loomed:
 
-![Misty green hillside meadow during the Sanasar cohort excursion](../assets/photos/sanasar-ridge-view.jpg)
-*Saturday afternoon, 13 June 2026 (`17:52 IST`): Lush Himalayan slopes in Sanasar, Jammu & Kashmir during InventX Week 2 cohort excursion. Photo: Soham Kadu (clean landscape photograph, approved from private archive).*
+| Sanasar Misty Pine Meadows (`Week 2 — 13 Jun 2026`) | Sanasar Valley Ridge (`Week 2 — 13 Jun 2026`) |
+|---|---|
+| ![Soham Kadu arms outstretched in misty Sanasar pine meadow](../assets/photos/sanasar-misty-meadow-arms-wide.jpg) | ![Soham Kadu portrait against Himalayan ridge at Sanasar](../assets/photos/sanasar-ridge-portrait.jpg) |
+| *Breathing in mountain mist at Sanasar after Week 2's first evaluation panels and Pinlock patent deep-dives.* | *Solo ridge portrait at Sanasar (`Stay INSPIRED`). Corroborated date `13 June 2026` (raw Canon EOS EXIF timestamp `2026-04-11` calibrated for `-63 day` body clock drift).* |
 
-- **Week 2 — Sanasar Excursion (`Saturday, 13 June 2026`)**: Fresh mountain air across green ridges, cohort laughter, and stepping away from whiteboards just long enough to reset mentally before Week 3's data collection push.
-- **Week 4 — Devi Pind Trek (`Saturday, 27 June 2026`)**: Arriving less than 48 hours after Week 4's grueling evaluation critique, climbing steep green trails with fellow participants gave Team 10 the headspace needed to charge straight into Week 5's intense optical simulation and patent drafting sprint.
+![Himalayan pine slopes and mud-roof shepherd hut at Sanasar](../assets/photos/sanasar-ridge-view.jpg)
+*Sanasar valley panorama captured on Soham's smartphone (`13 June 2026, 17:52 IST`), which provided the exact ground-truth clock anchor used to calibrate the `-63 day` EXIF offset on the DSLR event camera.*
+
+Two weeks later — **Saturday, 27 June 2026**, barely 48 hours after surviving Week 4's intense `Grade F` vertex-distance review — the cohort hiked the lush green trail to **Devi Pind**:
+
+![Soham Kadu smiling on the green hillside trail at Devi Pind](../assets/photos/devi-pind-trek-portrait.jpg)
+*Saturday, 27 June 2026 (`Devi Pind Trek`, raw DSLR EXIF `2026-04-25` + `63 days`): Smiling on the mountain trail before returning to campus Monday morning to code the five Python Gullstrand optical simulators and draft 30 patent claims.*
 
 ---
 

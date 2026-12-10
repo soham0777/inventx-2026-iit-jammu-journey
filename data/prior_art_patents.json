@@ -1,0 +1,178 @@
+{
+  "patents_analyzed": [
+    {
+      "id": "DE 101 33 810 C1",
+      "year": 2003,
+      "assignee": "Harald Rudorf",
+      "category": "Helmet-Mounted Ratchet",
+      "mechanism": "Brackets between outer shell & padding at eye level (Lidspaltenhohe) with ratchet sagittal slide & elongated pantoscopic tilt slots",
+      "limitation": "Requires specialized shortened eyeglass temples & custom internal liner interface"
+    },
+    {
+      "id": "US 7,798,635 B1",
+      "year": 2010,
+      "assignee": "David Shindler",
+      "category": "Direct Visor Bonding",
+      "mechanism": "Index-matched transparent adhesive permanently bonds Rx lens (>=40% aperture) directly onto inner visor concavity",
+      "limitation": "Flips up out of sight when visor opens; non-shareable; zero IPD adjustability; complex toric base-curve compensation"
+    },
+    {
+      "id": "US 9,918,508 B2",
+      "year": 2018,
+      "assignee": "Alphamicron Inc.",
+      "category": "Electro-Optic Buffer",
+      "mechanism": "Flexible ramped border buffer zone mounting 2D liquid-crystal tint cell onto 3D double-curved visor without stress birefringence",
+      "limitation": "Dynamic tint attenuation only (0 D refractive correction); coupled to moving visor"
+    },
+    {
+      "id": "US 11,350,689 B2",
+      "year": 2022,
+      "assignee": "Gentex Corp.",
+      "category": "Tactical Rail Visor",
+      "mechanism": "Viscoelastic bungee cords anchoring ballistic lens frame to military side dovetail rails + 3-piece quick-strip seal",
+      "limitation": "Requires external military accessory rails absent on civilian commuter helmets"
+    },
+    {
+      "id": "IN App VISI-CLEAR",
+      "year": 2023,
+      "assignee": "Chandigarh Group of Colleges",
+      "category": "Native Dual-Visor OEM",
+      "mechanism": "Built-in inner visor 'true fit frame' with dedicated anti-fog air ducts and antimicrobial lining (-20C to 140C)",
+      "limitation": "Requires completely new OEM helmet shell manufacturing; cannot retrofit existing helmets"
+    },
+    {
+      "id": "WO 1996/012985 A1",
+      "year": 1996,
+      "assignee": "Edward Trakhtenberg",
+      "category": "Invasive Forehead Bolt",
+      "mechanism": "Threaded screw bolt + polygonal anti-rotation peg driven into EPS forehead foam; snap-on temples for off-bike wear",
+      "limitation": "Puncturing impact-absorbing EPS forehead liner compromises DOT/ECE/BIS crash certification"
+    },
+    {
+      "id": "WO 2013/055217 A2",
+      "year": 2013,
+      "assignee": "HD Inspiration / Arnold",
+      "category": "In-Mold Photochromic",
+      "mechanism": "In-mold lamination fusing low-UV-stabilizer photochromic outer insert onto UV-stabilized polycarbonate shield",
+      "limitation": "Manufacturing process for tint control only; zero prescription capability"
+    },
+    {
+      "id": "EP 2 217 424 B1",
+      "year": 2008,
+      "assignee": "Pinlock Patent B.V.",
+      "category": "Pinlock Anti-Fog Core",
+      "mechanism": "Double-shield moisture-absorbing insert with injection-molded graduated silicone seal (0.5 mm -> 1.0 mm)",
+      "limitation": "Flexible non-Rx film; pin spacing (180-240 mm) varies across 159 brands"
+    },
+    {
+      "id": "US 6,922,850 B1",
+      "year": 2005,
+      "assignee": "Derek Arnold / Pinlock",
+      "category": "Eccentric Tension Pins",
+      "mechanism": "Rotatable eccentric visor pins adjusting compression on double-shield silicone bead",
+      "limitation": "Requires pre-drilled visor holes; cannot hold heavy rigid diopter blanks stably"
+    },
+    {
+      "id": "WO 2008/096178 A1",
+      "year": 2008,
+      "assignee": "HD Inspiration (Pinlock)",
+      "category": "Mushroom Dual-Lock",
+      "mechanism": "Pinless mushroom-shaped projection fasteners compressing perimeter seal onto older visors",
+      "limitation": "Still mounted on moving outer shield; obstructs peripheral aesthetics"
+    },
+    {
+      "id": "WO 2023/110663 A1",
+      "year": 2022,
+      "assignee": "Pinlock Patent B.V.",
+      "category": "Rotatable Add-On sleeves",
+      "mechanism": "Integrally molded visor protrusions with 90/120-deg rotatable add-on sleeves compensating insert shrinkage",
+      "limitation": "Model-locked visor geometry; zero optical vergence or IPD calibration"
+    },
+    {
+      "id": "EP 3 469 941 A1",
+      "year": 2017,
+      "assignee": "Pinlock Patent B.V.",
+      "category": "Integral U/Z/W Spacer",
+      "mechanism": "Deformed sheet U/Z/W spacer where thin compliant gasket is <=10% of spacer height",
+      "limitation": "Anti-misting spacer only"
+    }
+  ],
+  "pinlock_brand_variability": [
+    {
+      "brand": "Youth / Compact (AGV K1, EXO-R420)",
+      "pin_spacing_mm": 190,
+      "range_mm": "180\u2013200",
+      "pin_type": "One-Component",
+      "gap_mm": "0.5\u20131.0"
+    },
+    {
+      "brand": "Scorpion EXO Commuter",
+      "pin_spacing_mm": 200,
+      "range_mm": "195\u2013205",
+      "pin_type": "One-Component",
+      "gap_mm": "1.0\u20131.5"
+    },
+    {
+      "brand": "AGV Sport / Street",
+      "pin_spacing_mm": 210,
+      "range_mm": "205\u2013215",
+      "pin_type": "Three-Component",
+      "gap_mm": "1.5\u20132.0"
+    },
+    {
+      "brand": "HJC / Sedici (Proprietary HJ)",
+      "pin_spacing_mm": 215,
+      "range_mm": "210\u2013220",
+      "pin_type": "HJC-Specific / 3-Comp",
+      "gap_mm": "1.5\u20132.0"
+    },
+    {
+      "brand": "Shoei / Bell Full-Face",
+      "pin_spacing_mm": 220,
+      "range_mm": "215\u2013225",
+      "pin_type": "Two/Three-Component",
+      "gap_mm": "1.5\u20132.0"
+    },
+    {
+      "brand": "Arai Corsair / Touring",
+      "pin_spacing_mm": 225,
+      "range_mm": "220\u2013230",
+      "pin_type": "Two-Component",
+      "gap_mm": "1.5\u20132.0"
+    },
+    {
+      "brand": "Schuberth Flip-Up Modular",
+      "pin_spacing_mm": 230,
+      "range_mm": "225\u2013240",
+      "pin_type": "Three-Component",
+      "gap_mm": "1.5\u20132.5"
+    }
+  ],
+  "scientific_literature": [
+    {
+      "study": "Indian Urban Youth Spectacle Challenges (Mangalore / Tier-2 City, N = 118)",
+      "key_metrics": "72% fogging, 67.6% scratches/smudges, 66% rain blur, 64.5% handling vigilance, 61% cost (p=0.038) & dependency, 56% improper fit & mask/sunglass block (p=0.041), 51.7% glare",
+      "design_impact": "Confirmed fogging, rain protection, scratch durability, and handling robustness are co-equal with ear pain"
+    },
+    {
+      "study": "European Driving Test (EDT) Visual Field Perimetry (N = 30, EU Dir. 2009/113/EC)",
+      "key_metrics": "Thick spectacle frames caused peripheral scotomas in 37% (Frame B) & 20% (Frame C) vs 1 point in thin Frame A; wide temples cut temporal eye-motion VF by 33%; larger VD worsened scotomas",
+      "design_impact": "Mandated >=110.4 deg wide 53 mm clear aperture & zero thick temporal frame arms inside ECE 22.05 (105 deg/side) envelope"
+    },
+    {
+      "study": "BIS Full-Face Helmet Comfort CFD & FEA (Indian Riders, N = 100, 58 cm BIS)",
+      "key_metrics": "ANSYS 25 MPa static side load + 3D RANS k-epsilon CFD showed high-pressure forehead scoops -> low-pressure chin/side outlets evacuate exhaled CO2 without raising von Mises stress",
+      "design_impact": "Guided maintaining unobstructed chin-to-brow convection corridor (30-35 mm air gap) behind inner lenses"
+    },
+    {
+      "study": "Cranial Clamping & Shared Mobility Compliance (Du et al. 2024; Wang et al. Logit)",
+      "key_metrics": "Discomfort scales linearly with temple clamping force (p<0.01; 2.3x faster fatigue in female/older users); glasses incompatibility drives up to 57% helmet avoidance; Karachi non-use: 44% bulk, 34% heat, 25% vision",
+      "design_impact": "Proved zero-facial-contact load decoupling directly serves road-safety compliance"
+    },
+    {
+      "study": "Ophthalmic Standards: ISO 8624, ISO 8980-1 & Prentice's Rule (Delta = c * F)",
+      "key_metrics": "2 mm decentration on -4.00 D induces 0.8 prism diopters; eye-box requires <=1.0 mm horiz / <=0.5 mm vert alignment across 60-70 mm adult IPD; magnification M = 1/(1 - d*F)",
+      "design_impact": "Proved fixed universal lens mounts are optically unsafe, necessitating precision Acetal (POM) lateral IPD rails & VD compensation"
+    }
+  ]
+}
