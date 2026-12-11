@@ -4,7 +4,7 @@ Chronological reconstruction of **Team 10's six-week residential invention sprin
 
 | Chapter | Title & Chronological Window | Key Documentary & Technical Evidence |
 |---|---|---|
-| **Chapter 01** | [`01-before-inventx-selection-and-mindset.md`](./01-before-inventx-selection-and-mindset.md)<br>*Jan – 28 May 2026* | Rejection-to-selection arc (`InventX Selection` `18 May`), Sanjivani University HOD approval (`25 May`), pre-departure preparation. |
+| **Chapter 01** | [`01-before-inventx-selection-and-mindset.md`](./01-before-inventx-selection-and-mindset.md)<br>*Jan – 28 May 2026* | Rejection-to-selection arc (`InventX Selection` `08 May`), Sanjivani University HOD approval (`25 May`), pre-departure preparation. |
 | **Chapter 02** | [`02-arrival-orientation-and-team-formation.md`](./02-arrival-orientation-and-team-formation.md)<br>*29 May – 04 Jun 2026 (Week 1)* | Arrival at Jagti Nagrota campus, **4 Orientation-Day `.stl` rapid prints (`30 May, 12:44–13:36 IST`)**, resolving **Team Number 10** (`Gurneet Kaur`, `Kushal Singh`, `Soham Prabhakar Kadu`). |
 | **Chapter 03** | [`03-empathize-survey-and-problem-discovery.md`](./03-empathize-survey-and-problem-discovery.md)<br>*01 – 12 Jun 2026 (Weeks 1–2)* | Human-centred **EMPATHIZE** phase, Ishikawa fishbone root-cause analysis, `9×9` (`81-cell`) Lotus Blossom, primary rider survey (`N = 114`; `66.7%` unsafe compromises). |
 | **Chapter 04** | [`04-research-optics-modeling-and-prior-art.md`](./04-research-optics-modeling-and-prior-art.md)<br>*08 – 22 Jun 2026 (Weeks 2–3)* | Synthesis of `17` patents & `7` clinical/CFD studies, `Pinlock` `180–240 mm` geometry audit, SLA Clear resin inquiry (`15 Jun`), Jammu Ophthalmology trial-frame visit (`20 Jun`), `2 AM` university ERP balancing act. |
