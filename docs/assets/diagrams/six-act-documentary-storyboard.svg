@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 710" width="1200" height="710" role="img" aria-labelledby="sb-doc-title sb-doc-desc">
+  <title id="sb-doc-title">InventX 2026 Six-Act Documentary Storyboard — Team 10, IIT Jammu</title>
+  <desc id="sb-doc-desc">Six-panel chronological filmstrip storyboard tracing Soham Kadu and Team 10 from the 2025 rejection and Day-1 rapid prints through the 114-rider survey, Week 4 Grade F pivot, Gullstrand Python ray-tracers, and Indian Provisional Patent 202611112743.</desc>
+
+  <!-- Artboard background -->
+  <rect width="1200" height="710" rx="12" fill="#faf7f2" stroke="#c7bdb0" stroke-width="2"/>
+
+  <!-- Top Cinema Filmstrip Header -->
+  <rect x="0" y="0" width="1200" height="86" rx="10" fill="#14213d"/>
+  <rect x="0" y="76" width="1200" height="10" fill="#14213d"/>
+  <rect x="0" y="83" width="1200" height="3" fill="#fbbf24"/>
+
+  <!-- Filmstrip sprocket accents -->
+  <g fill="#1e335c">
+    <rect x="24" y="10" width="18" height="10" rx="2"/><rect x="54" y="10" width="18" height="10" rx="2"/><rect x="84" y="10" width="18" height="10" rx="2"/>
+    <rect x="1098" y="10" width="18" height="10" rx="2"/><rect x="1128" y="10" width="18" height="10" rx="2"/><rect x="1158" y="10" width="18" height="10" rx="2"/>
+  </g>
+
+  <text x="36" y="39" fill="#fbbf24" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4">DOCUMENTARY STORYBOARD · SIX ACTS · VERIFIED PRIMARY ARCHIVE (1,604 FILES)</text>
+  <text x="36" y="67" fill="#ffffff" font-family="Georgia, serif" font-size="23" font-weight="700">From a 2025 Rejection to Indian Provisional Patent 202611112743 (IIT Jammu)</text>
+
+  <!-- ==================== ROW 1 (ACTS I, II, III) ==================== -->
+
+  <!-- ACT I -->
+  <g transform="translate(28, 106)">
+    <rect width="364" height="272" rx="8" fill="#ffffff" stroke="#dfd8cc" stroke-width="1.5"/>
+    <rect width="364" height="34" rx="7" fill="#1e293b"/>
+    <text x="14" y="22" fill="#fbbf24" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">ACT I · APR 2025 → MAY 2026</text>
+    <text x="350" y="22" text-anchor="end" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="10.5">FORGE</text>
+
+    <!-- Visual scene box -->
+    <rect x="14" y="44" width="336" height="96" rx="6" fill="#f3ede2" stroke="#dfd8cc"/>
+    <!-- Timeline path 2025 X -> Lab -> 2026 Check -->
+    <line x1="58" y1="92" x2="306" y2="92" stroke="#14213d" stroke-width="2.5" stroke-dasharray="5,4"/>
+    <circle cx="64" cy="92" r="20" fill="#ffe4e6" stroke="#9f1239" stroke-width="2"/>
+    <text x="64" y="97" text-anchor="middle" fill="#9f1239" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">2025 ✕</text>
+    <text x="64" y="128" text-anchor="middle" fill="#526071" font-family="system-ui, sans-serif" font-size="10">Rejected</text>
+
+    <rect x="136" y="68" width="92" height="48" rx="6" fill="#14213d"/>
+    <text x="182" y="88" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700">TINKERERS'</text>
+    <text x="182" y="103" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, Consolas, monospace" font-size="10">LAB MANAGER</text>
+
+    <circle cx="298" cy="92" r="21" fill="#dcfce7" stroke="#0f766e" stroke-width="2"/>
+    <text x="298" y="97" text-anchor="middle" fill="#065f46" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">2026 ✓</text>
+    <text x="298" y="128" text-anchor="middle" fill="#065f46" font-family="system-ui, sans-serif" font-size="10" font-weight="700">Selected 08 May</text>
+
+    <text x="14" y="162" fill="#14213d" font-family="Georgia, serif" font-size="15.5" font-weight="700">1. Persistence Before Arrival</text>
+    <text x="14" y="183" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">Turned an April 2025 rejection into 365 days of hands-on</text>
+    <text x="14" y="200" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">prototyping at Sanjivani University. Declined a competing</text>
+    <text x="14" y="217" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">SIPAR offer (21 May) to commit 100% to IIT Jammu.</text>
+    <rect x="14" y="234" width="336" height="25" rx="4" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text x="22" y="251" fill="#0f766e" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">Evidence: Selection Mail (08 May) · HOD NOC (25 May)</text>
+  </g>
+
+  <!-- ACT II -->
+  <g transform="translate(418, 106)">
+    <rect width="364" height="272" rx="8" fill="#ffffff" stroke="#dfd8cc" stroke-width="1.5"/>
+    <rect width="364" height="34" rx="7" fill="#1e293b"/>
+    <text x="14" y="22" fill="#fbbf24" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">ACT II · 29 MAY → 03 JUN (WK 1)</text>
+    <text x="350" y="22" text-anchor="end" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="10.5">SPARK</text>
+
+    <rect x="14" y="44" width="336" height="96" rx="6" fill="#f3ede2" stroke="#dfd8cc"/>
+    <!-- 3D Printer nozzle + 3 team nodes -->
+    <rect x="34" y="58" width="98" height="68" rx="6" fill="#ffffff" stroke="#14213d" stroke-width="1.5"/>
+    <polygon points="75,64 91,64 86,78 80,78" fill="#b45309"/>
+    <rect x="56" y="96" width="54" height="14" rx="3" fill="#0f766e"/>
+    <text x="83" y="120" text-anchor="middle" fill="#14213d" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700">4 STLs @ 12:44</text>
+
+    <circle cx="195" cy="78" r="16" fill="#14213d"/><text x="195" y="82" text-anchor="middle" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="10" font-weight="700">GK</text>
+    <circle cx="248" cy="78" r="16" fill="#14213d"/><text x="248" y="82" text-anchor="middle" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="10" font-weight="700">KS</text>
+    <circle cx="301" cy="78" r="16" fill="#14213d"/><text x="301" y="82" text-anchor="middle" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="10" font-weight="700">SK</text>
+    <rect x="176" y="103" width="144" height="22" rx="4" fill="#fffbeb" stroke="#fbbf24"/>
+    <text x="248" y="118" text-anchor="middle" fill="#92400e" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700">TEAM NUMBER 10</text>
+
+    <text x="14" y="162" fill="#14213d" font-family="Georgia, serif" font-size="15.5" font-weight="700">2. Day-1 Prints, Skits &amp; Team 10</text>
+    <text x="14" y="183" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">Queued 4 rapid prints 2.5 hrs after Orientation, broke</text>
+    <text x="14" y="200" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">cultural shyness filming "Unnecessary Inventions" skits,</text>
+    <text x="14" y="217" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">&amp; united Gurneet (GNA), Kushal (DTU) &amp; Soham (SU).</text>
+    <rect x="14" y="234" width="336" height="25" rx="4" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text x="22" y="251" fill="#0f766e" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">Evidence: 4 .STL Binaries · 5 Skit Videos (01 Jun)</text>
+  </g>
+
+  <!-- ACT III -->
+  <g transform="translate(808, 106)">
+    <rect width="364" height="272" rx="8" fill="#ffffff" stroke="#dfd8cc" stroke-width="1.5"/>
+    <rect width="364" height="34" rx="7" fill="#1e293b"/>
+    <text x="14" y="22" fill="#fbbf24" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">ACT III · 04 → 20 JUN (WKS 2–3)</text>
+    <text x="350" y="22" text-anchor="end" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="10.5">EMPATHIZE</text>
+
+    <rect x="14" y="44" width="336" height="96" rx="6" fill="#f3ede2" stroke="#dfd8cc"/>
+    <!-- Survey bar + Trial frame icon -->
+    <rect x="30" y="58" width="168" height="20" rx="3" fill="#ffffff" stroke="#c7bdb0"/>
+    <rect x="30" y="58" width="135" height="20" rx="3" fill="#0f766e"/>
+    <text x="36" y="72" fill="#ffffff" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">80.7% Spectacle Friction</text>
+
+    <rect x="30" y="85" width="168" height="20" rx="3" fill="#ffffff" stroke="#c7bdb0"/>
+    <rect x="30" y="85" width="112" height="20" rx="3" fill="#b45309"/>
+    <text x="36" y="99" fill="#ffffff" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">66.7% Unsafe Vision</text>
+    <text x="30" y="123" fill="#526071" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700">Primary Survey: N = 114</text>
+
+    <!-- Trial frame spectacle circles -->
+    <circle cx="250" cy="88" r="22" fill="#ffffff" stroke="#14213d" stroke-width="3"/>
+    <circle cx="306" cy="88" r="22" fill="#ffffff" stroke="#14213d" stroke-width="3"/>
+    <line x1="272" y1="88" x2="284" y2="88" stroke="#b45309" stroke-width="4"/>
+    <text x="278" y="126" text-anchor="middle" fill="#14213d" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700">Eye Clinic 20 Jun</text>
+
+    <text x="14" y="162" fill="#14213d" font-family="Georgia, serif" font-size="15.5" font-weight="700">3. 114 Riders, 81-Cell Lotus &amp; Clinic</text>
+    <text x="14" y="183" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">Surveyed 114 Indian commuters, mapped 81 Lotus Blossom</text>
+    <text x="14" y="200" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">constraints, audited 17 patents, &amp; measured clinical</text>
+    <text x="14" y="217" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">trial-frame IPD/vertex scales at a Jammu eye hospital.</text>
+    <rect x="14" y="234" width="336" height="25" rx="4" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text x="22" y="251" fill="#0f766e" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">Evidence: survey_summary.json · 2 Clinic Photos</text>
+  </g>
+
+  <!-- ==================== ROW 2 (ACTS IV, V, VI) ==================== -->
+
+  <!-- ACT IV -->
+  <g transform="translate(28, 400)">
+    <rect width="364" height="282" rx="8" fill="#ffffff" stroke="#fda4af" stroke-width="1.8"/>
+    <rect width="364" height="34" rx="7" fill="#881337"/>
+    <text x="14" y="22" fill="#fde68a" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">ACT IV · 23–25 JUN (WEEK 4)</text>
+    <text x="350" y="22" text-anchor="end" fill="#fecdd3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">CRUCIBLE</text>
+
+    <rect x="14" y="44" width="336" height="96" rx="6" fill="#fff1f2" stroke="#fecdd3"/>
+    <rect x="28" y="58" width="88" height="66" rx="6" fill="#ffe4e6" stroke="#9f1239" stroke-width="2"/>
+    <text x="72" y="88" text-anchor="middle" fill="#9f1239" font-family="Georgia, serif" font-size="24" font-weight="700">F</text>
+    <text x="72" y="112" text-anchor="middle" fill="#881337" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700">16:04 VD Math</text>
+
+    <rect x="128" y="58" width="96" height="66" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+    <text x="176" y="88" text-anchor="middle" fill="#92400e" font-family="Georgia, serif" font-size="22" font-weight="700">D- / D+</text>
+    <text x="176" y="112" text-anchor="middle" fill="#92400e" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700">Drilling &amp; Pocket</text>
+
+    <rect x="236" y="58" width="100" height="66" rx="6" fill="#14213d"/>
+    <text x="286" y="82" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700">24:40 ADVICE</text>
+    <text x="286" y="100" text-anchor="middle" fill="#ffffff" font-family="Georgia, serif" font-size="10.5" font-style="italic">"Do not change</text>
+    <text x="286" y="114" text-anchor="middle" fill="#ffffff" font-family="Georgia, serif" font-size="10.5" font-style="italic">the distance."</text>
+
+    <text x="14" y="162" fill="#881337" font-family="Georgia, serif" font-size="15.5" font-weight="700">4. The 26-Minute Jury Autopsy</text>
+    <text x="14" y="183" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">Gen-1 Pinlock + fasteners collapsed under cross-exam:</text>
+    <text x="14" y="200" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">no shell drilling allowed, 180–240 mm pin mismatch, §103</text>
+    <text x="14" y="217" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">obviousness warning, &amp; uncompensated vertex defocus.</text>
+    <rect x="14" y="242" width="336" height="25" rx="4" fill="#fff1f2" stroke="#fda4af"/>
+    <text x="22" y="259" fill="#9f1239" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">Evidence: week4_evaluation_autopsy.json (10 Grades)</text>
+  </g>
+
+  <!-- ACT V -->
+  <g transform="translate(418, 400)">
+    <rect width="364" height="282" rx="8" fill="#ffffff" stroke="#dfd8cc" stroke-width="1.5"/>
+    <rect width="364" height="34" rx="7" fill="#0f766e"/>
+    <text x="14" y="22" fill="#fef3c7" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">ACT V · 27 JUN → 09 JUL (WKS 5–6)</text>
+    <text x="350" y="22" text-anchor="end" fill="#ccfbf1" font-family="ui-monospace, Consolas, monospace" font-size="10.5">BREAKTHROUGH</text>
+
+    <rect x="14" y="44" width="336" height="96" rx="6" fill="#0f172a"/>
+    <!-- Gullstrand rays converging on retina -->
+    <line x1="34" y1="68" x2="118" y2="68" stroke="#38bdf8" stroke-width="1.8"/>
+    <line x1="34" y1="92" x2="118" y2="92" stroke="#38bdf8" stroke-width="1.8"/>
+    <line x1="34" y1="116" x2="118" y2="116" stroke="#38bdf8" stroke-width="1.8"/>
+    <line x1="118" y1="56" x2="118" y2="128" stroke="#6ee7b7" stroke-width="3.5"/>
+    <line x1="118" y1="68" x2="212" y2="92" stroke="#fbbf24" stroke-width="1.8"/>
+    <line x1="118" y1="92" x2="212" y2="92" stroke="#fbbf24" stroke-width="1.8"/>
+    <line x1="118" y1="116" x2="212" y2="92" stroke="#fbbf24" stroke-width="1.8"/>
+    <path d="M 204 58 Q 222 92 204 126" fill="none" stroke="#fb923c" stroke-width="3.5"/>
+    <circle cx="212" cy="92" r="4" fill="#fde047"/>
+    <text x="234" y="78" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">53 mm = 110.4°</text>
+    <text x="234" y="96" fill="#fbbf24" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">3M VHB + POM</text>
+    <text x="234" y="114" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="10">09 Jul Dusk Ride</text>
+
+    <text x="14" y="162" fill="#14213d" font-family="Georgia, serif" font-size="15.5" font-weight="700">5. Gullstrand Ray Code &amp; Gen-3 Build</text>
+    <text x="14" y="183" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">Coded 5 Python ABCD optical simulators after Devi Pind,</text>
+    <text x="14" y="200" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">decoupled from moving visor via 3M VHB + Acetal 60–70 mm</text>
+    <text x="14" y="217" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">IPD sliders, &amp; tested on dusk KTM runs outside Gomti.</text>
+    <rect x="14" y="242" width="336" height="25" rx="4" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text x="22" y="259" fill="#0f766e" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">Evidence: 5 .py Modules · POV &amp; Dusk Ride Videos</text>
+  </g>
+
+  <!-- ACT VI -->
+  <g transform="translate(808, 400)">
+    <rect width="364" height="282" rx="8" fill="#ffffff" stroke="#fbbf24" stroke-width="1.8"/>
+    <rect width="364" height="34" rx="7" fill="#14213d"/>
+    <text x="14" y="22" fill="#fbbf24" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">ACT VI · 10 JUL → 20 SEP 2026</text>
+    <text x="350" y="22" text-anchor="end" fill="#fde68a" font-family="ui-monospace, Consolas, monospace" font-size="10.5">LEGACY</text>
+
+    <rect x="14" y="44" width="336" height="96" rx="6" fill="#fffbeb" stroke="#fde68a"/>
+    <rect x="28" y="58" width="144" height="68" rx="6" fill="#14213d"/>
+    <text x="100" y="80" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700">IPO APPLICATION</text>
+    <text x="100" y="99" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">202611112743</text>
+    <text x="100" y="116" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="9.5">Filed 20 Sep 2026</text>
+
+    <rect x="186" y="58" width="150" height="68" rx="6" fill="#ffffff" stroke="#b45309" stroke-width="1.5"/>
+    <text x="261" y="79" text-anchor="middle" fill="#92400e" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700">OPEN MONOGRAPH</text>
+    <text x="261" y="97" text-anchor="middle" fill="#14213d" font-family="Georgia, serif" font-size="12" font-weight="700">MIT + CC BY 4.0</text>
+    <text x="261" y="115" text-anchor="middle" fill="#526071" font-family="system-ui, sans-serif" font-size="10">For Future Cohorts</text>
+
+    <text x="14" y="162" fill="#14213d" font-family="Georgia, serif" font-size="15.5" font-weight="700">6. Finale Jury, Patent &amp; Pay-It-Forward</text>
+    <text x="14" y="183" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">Pitched live before the 7-member Grand Finale Jury (10 Jul),</text>
+    <text x="14" y="200" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">co-signed Patent Form 1 across 3 universities, &amp; built this</text>
+    <text x="14" y="217" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">open interactive handbook so future students thrive.</text>
+    <rect x="14" y="242" width="336" height="25" rx="4" fill="#fffbeb" stroke="#fcd34d"/>
+    <text x="22" y="259" fill="#92400e" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">Milestone: Complete Spec Window → 20 Sep 2027</text>
+  </g>
+</svg>

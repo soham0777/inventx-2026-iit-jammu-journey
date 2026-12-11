@@ -44,7 +44,11 @@ Together, **Gurneet Kaur**, **Kushal Singh**, and **Soham Kadu** translated thos
 
 - **07 July 2026 (`Green-Cloth Studio Shoot`)**: Assembled the full-face black SMK helmet prototype with 3D-printed viewport latches and optical carrier across `10` studio validation stills (`[Archive Evidence]`).
 - **08–09 July 2026 (`Slide Deck Expansion 18 → 23 → 25 Slides`)**: Integrated WHO global vision metrics, Mangalore community medicine benchmarks, vertex compensation charts, and contact-lens environmental failure modes (wind desiccation, UV, dust).
-- **09 July 2026 (`19:13–19:21 IST` — Ten Twilight Road-Test Runs)**: Outside **गोमती (`GOMTI`)** academic block at IIT Jammu, recorded ten consecutive 1080p motorcycle riding & bump-stability clips at dusk — verifying headlight glare clarity, visor-open airflow independence, and vibration retention hours before Grand Finale booths opened.
+- **09 July 2026 (`19:13–19:21 IST` — Ten Twilight Road-Test Runs)**: Outside **गोमती (`GOMTI`)** academic block at IIT Jammu, co-inventor **Kushal Singh** rode ten consecutive 1080p motorcycle bump-stability runs at dusk while we documented first-person viewport sightlines, headlight glare clarity, and visor-open airflow independence hours before Grand Finale booths opened (full video suite on [`../videos.html`](../videos.html)):
+
+| First-Person Rider POV (`53 mm` Dual Apertures) | Dusk Campus Road Trial (`09 Jul 2026`, Plate Pixelated) |
+|---|---|
+| ![First-Person Rider POV](../assets/gifs/pov-through-visor.gif) | ![Kushal Singh Dusk Field Trial](../assets/gifs/kushal-field-test.gif) |
 
 ---
 

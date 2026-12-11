@@ -18,7 +18,7 @@ When words felt hesitant, hands-on fabrication spoke immediately. Between **`12:
 ![Hostel morning selfie during Week 1 at IIT Jammu](../assets/photos/hostel-week1-morning.jpg)
 *Saturday morning, 06 June 2026 (`07:56 AM`): quiet hostel lounge frame at IIT Jammu wrapping up Week 1.*
 
-By **Monday, 1 June 2026**, cohort *Unnecessary Invention* icebreaker builds and lawn UNO games dissolved the initial awkwardness across all `30` IIT Jammu participants.
+By **Monday, 1 June 2026**, cohort ***Unnecessary Inventions*** icebreaker builds — a 48-hour warmup where unfamiliar students across India teamed up to rapid-prototype funny green-PLA contraptions and shoot campus infomercials (`NECKFLIX` wristwatch chin stand, `Snack-Plate Phone Clip`, `LEAN LOOP` bus-strap pillow, `Med Punch` blister ring, and `UNO on the Hostel Lawn` — preserved on [`../videos.html#icebreaker-skits`](../videos.html#icebreaker-skits)) — dissolved the initial awkwardness across all `30` IIT Jammu participants.
 
 ---
 
@@ -27,8 +27,8 @@ By **Monday, 1 June 2026**, cohort *Unnecessary Invention* icebreaker builds and
 Documentary verification across four independent sources (`IIT Jammu Inventions 2026.csv`, Finale booth banner, slide decks, and signed Patent Form 1) confirms that **"Team 10" meant Team Number 10** — a **3-member interdisciplinary team** in **Mobility & Transport** (`30 students across 10 teams` at IIT Jammu; `59 students across 20 teams` across IIT Jammu & IIT Gandhinagar `[Official MBF Public Info]`):
 
 - **Gurneet Kaur** (*GNA University*) — Primary `N = 114` rider empathy survey lead, collaborative industrial/CAD geometry & storytelling developer, Finale co-presenter, co-inventor (`202611112743`).
-- **Kushal Singh** (*Delhi Technological University*) — Collaborative mechanical CAD contributor, pitch script organizer (`19 Jun`), helmet wear-fit demonstrator, Finale co-presenter, co-inventor (`202611112743`).
-- **Soham Prabhakar Kadu** (*Sanjivani University*) — Python Gullstrand optical & vertex-distance simulators (`src/optical-simulators/`), 17-patent & 7-paper prior-art synthesis, SLA Clear resin inquiry, Jammu ophthalmology clinic trial-frame check (`20 Jun`), dusk motorcycle field tests (`09 Jul`), Finale live demo lead, co-inventor (`202611112743`).
+- **Kushal Singh** (*Delhi Technological University*) — Collaborative mechanical CAD contributor, pitch script organizer (`19 Jun`), baseline spectacle-snagging & `09 Jul` dusk KTM motorcycle field-test demonstrator, Finale co-presenter, co-inventor (`202611112743`).
+- **Soham Prabhakar Kadu** (*Sanjivani University*) — Python Gullstrand optical & vertex-distance simulators (`src/optical-simulators/`), 17-patent & 7-paper prior-art synthesis, SLA Clear resin inquiry, Jammu ophthalmology clinic trial-frame check (`20 Jun`), field-test videographer & Finale live demo lead, co-inventor (`202611112743`).
 
 ---
 

@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" width="1200" height="690" role="img" aria-labelledby="ux-sb-title ux-sb-desc">
+  <title id="ux-sb-title">Commuter User-Experience Storyboard: Before vs. With Integrated Optical Visor</title>
+  <desc id="ux-sb-desc">Six-panel industrial design UX storyboard contrasting the daily friction of wearing prescription spectacles inside a full-face helmet (Frames 1-3) against the tool-free brow-mounted Integrated Optical Visor workflow including off-bike pocket storage (Frames 4-6).</desc>
+
+  <rect width="1200" height="690" rx="12" fill="#faf7f2" stroke="#c7bdb0" stroke-width="2"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1200" height="78" rx="10" fill="#14213d"/>
+  <rect x="0" y="68" width="1200" height="10" fill="#14213d"/>
+  <rect x="0" y="75" width="1200" height="3" fill="#0f766e"/>
+  <text x="34" y="34" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.3">HUMAN-CENTRED UX STORYBOARD · SOLVING ON-BIKE VISION &amp; WEEK 4'S "GRADE D-" OFF-BIKE TRANSITION</text>
+  <text x="34" y="61" fill="#ffffff" font-family="Georgia, serif" font-size="22" font-weight="700">A Spectacle-Wearing Indian Rider's Commute: Baseline Friction vs. Gen-3 Workflow</text>
+
+  <!-- Strip 1 Label -->
+  <rect x="28" y="94" width="1144" height="28" rx="5" fill="#ffe4e6" stroke="#fda4af"/>
+  <text x="42" y="113" fill="#9f1239" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">BASELINE REALITY (N = 114 RIDER SURVEY) — WHY 80.7% STRUGGLE &amp; 66.7% FEEL UNSAFE</text>
+
+  <!-- SCENE 1 -->
+  <g transform="translate(28, 132)">
+    <rect width="364" height="218" rx="8" fill="#ffffff" stroke="#fda4af" stroke-width="1.4"/>
+    <rect x="12" y="12" width="340" height="86" rx="6" fill="#fff1f2"/>
+    <!-- Helmet squeezing wire frames -->
+    <path d="M 135 84 C 130 34, 234 34, 229 84 Z" fill="#334155"/>
+    <rect x="148" y="54" width="68" height="22" rx="4" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="132" y1="64" x2="154" y2="64" stroke="#dc2626" stroke-width="3"/>
+    <line x1="210" y1="64" x2="232" y2="64" stroke="#dc2626" stroke-width="3"/>
+    <text x="64" y="68" text-anchor="middle" fill="#9f1239" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">PINCH!</text>
+    <text x="296" y="68" text-anchor="middle" fill="#9f1239" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">SNAG!</text>
+
+    <text x="14" y="122" fill="#881337" font-family="Georgia, serif" font-size="15" font-weight="700">Frame 01 · Put-On Temple Snag</text>
+    <text x="14" y="143" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">Rider removes glasses, pulls helmet on, then forces</text>
+    <text x="14" y="160" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">thin metal temples between tight EPS foam and ears,</text>
+    <text x="14" y="177" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">bending hinges and clamping auricular nerves.</text>
+    <text x="14" y="202" fill="#9f1239" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">Survey: 46.5% put-on snag · 33.3% ear/temple pain</text>
+  </g>
+
+  <!-- SCENE 2 -->
+  <g transform="translate(418, 132)">
+    <rect width="364" height="218" rx="8" fill="#ffffff" stroke="#fda4af" stroke-width="1.4"/>
+    <rect x="12" y="12" width="340" height="86" rx="6" fill="#fff1f2"/>
+    <!-- Foggy lenses + downward slip arrow -->
+    <circle cx="148" cy="54" r="21" fill="#cbd5e1" fill-opacity="0.85" stroke="#475569" stroke-width="2.5"/>
+    <circle cx="216" cy="54" r="21" fill="#cbd5e1" fill-opacity="0.85" stroke="#475569" stroke-width="2.5"/>
+    <line x1="169" y1="54" x2="195" y2="54" stroke="#475569" stroke-width="2.5"/>
+    <text x="148" y="58" text-anchor="middle" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700">FOG</text>
+    <text x="216" y="58" text-anchor="middle" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700">FOG</text>
+    <text x="292" y="60" text-anchor="middle" fill="#9f1239" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">↓ SLIP</text>
+
+    <text x="14" y="122" fill="#881337" font-family="Georgia, serif" font-size="15" font-weight="700">Frame 02 · Traffic Fog &amp; Pothole Slip</text>
+    <text x="14" y="143" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">Stopped at monsoon signals, warm breath mists four</text>
+    <text x="14" y="160" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">optical surfaces. Speed-breakers jar frames downward,</text>
+    <text x="14" y="177" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">forcing one-handed visor openings mid-traffic.</text>
+    <text x="14" y="202" fill="#9f1239" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">Survey: 32.5% mid-ride poking · 66.7% unsafe blur</text>
+  </g>
+
+  <!-- SCENE 3 -->
+  <g transform="translate(808, 132)">
+    <rect width="364" height="218" rx="8" fill="#ffffff" stroke="#fda4af" stroke-width="1.4"/>
+    <rect x="12" y="12" width="340" height="86" rx="6" fill="#1e293b"/>
+    <!-- Night glare starbursts -->
+    <circle cx="132" cy="54" r="14" fill="#fde047" fill-opacity="0.35"/>
+    <circle cx="132" cy="54" r="6" fill="#fef08a"/>
+    <line x1="106" y1="54" x2="158" y2="54" stroke="#fde047" stroke-width="2"/>
+    <line x1="132" y1="30" x2="132" y2="78" stroke="#fde047" stroke-width="2"/>
+    <circle cx="226" cy="54" r="16" fill="#fde047" fill-opacity="0.35"/>
+    <circle cx="226" cy="54" r="7" fill="#fef08a"/>
+    <line x1="198" y1="54" x2="254" y2="54" stroke="#fde047" stroke-width="2"/>
+    <line x1="226" y1="28" x2="226" y2="80" stroke="#fde047" stroke-width="2"/>
+
+    <text x="14" y="122" fill="#881337" font-family="Georgia, serif" font-size="15" font-weight="700">Frame 03 · Night Glare &amp; Avoidance</text>
+    <text x="14" y="143" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">Tilted pantoscopic angles and scratched coatings scatter</text>
+    <text x="14" y="160" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">oncoming high-beams; many commuters ride short trips</text>
+    <text x="14" y="177" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">either without glasses or with unstrapped helmets.</text>
+    <text x="14" y="202" fill="#9f1239" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">Survey: 41.2% night glare · 46.5% face 3+ hazards</text>
+  </g>
+
+  <!-- Strip 2 Label -->
+  <rect x="28" y="370" width="1144" height="28" rx="5" fill="#dcfce7" stroke="#86efac"/>
+  <text x="42" y="389" fill="#065f46" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">REDESIGNED GEN-3 WORKFLOW (POST-WEEK-4 PIVOT) — ZERO TEMPLES, COMPENSATED OPTICS &amp; 1-CLICK DETACH</text>
+
+  <!-- SCENE 4 -->
+  <g transform="translate(28, 408)">
+    <rect width="364" height="252" rx="8" fill="#ffffff" stroke="#86efac" stroke-width="1.6"/>
+    <rect x="12" y="12" width="340" height="88" rx="6" fill="#f0fdf4"/>
+    <!-- VHB Brow dock + snap module -->
+    <rect x="112" y="24" width="140" height="12" rx="3" fill="#14213d"/>
+    <text x="182" y="33" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, Consolas, monospace" font-size="8.5" font-weight="700">3M VHB BROW DOCK</text>
+    <circle cx="148" cy="64" r="20" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+    <circle cx="216" cy="64" r="20" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+    <rect x="175" y="42" width="14" height="36" rx="2" fill="#ea580c"/>
+    <text x="60" y="66" text-anchor="middle" fill="#065f46" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">CLICK ↑</text>
+
+    <text x="14" y="124" fill="#065f46" font-family="Georgia, serif" font-size="15" font-weight="700">Frame 04 · Zero-Drill Brow Dock</text>
+    <text x="14" y="145" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">Non-invasive 3M VHB dock bonds inside the upper</text>
+    <text x="14" y="162" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">viewport bezel (zero EPS carving, zero shell holes).</text>
+    <text x="14" y="179" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">Helmet slides on effortlessly with zero ear clamping.</text>
+    <rect x="14" y="212" width="336" height="25" rx="4" fill="#f0fdf4" stroke="#bbf7d0"/>
+    <text x="22" y="229" fill="#065f46" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">Fixes Week 4 12:35 Drilling Critique (Grade D+ → Pass)</text>
+  </g>
+
+  <!-- SCENE 5 -->
+  <g transform="translate(418, 408)">
+    <rect width="364" height="252" rx="8" fill="#ffffff" stroke="#86efac" stroke-width="1.6"/>
+    <rect x="12" y="12" width="340" height="88" rx="6" fill="#f0fdf4"/>
+    <!-- Sliding IPD track + 110.4 deg FOV cone -->
+    <line x1="96" y1="36" x2="268" y2="36" stroke="#14213d" stroke-width="4"/>
+    <circle cx="144" cy="64" r="21" fill="#e0f2fe" stroke="#0369a1" stroke-width="2.5"/>
+    <circle cx="220" cy="64" r="21" fill="#e0f2fe" stroke="#0369a1" stroke-width="2.5"/>
+    <text x="144" y="68" text-anchor="middle" fill="#0369a1" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700">-4.90D</text>
+    <text x="220" y="68" text-anchor="middle" fill="#0369a1" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700">-4.90D</text>
+    <text x="182" y="27" text-anchor="middle" fill="#14213d" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700">← 60–70 mm POM IPD →</text>
+
+    <text x="14" y="124" fill="#065f46" font-family="Georgia, serif" font-size="15" font-weight="700">Frame 05 · Vertex-Matched 110.4° Ride</text>
+    <text x="14" y="145" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">Acetal (POM) lateral track aligns IPD within ±0.65 mm;</text>
+    <text x="14" y="162" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">vertex-compensated 53 mm CR-39 optics stay right in</text>
+    <text x="14" y="179" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">the sightline even when outer visor flips open at lights.</text>
+    <rect x="14" y="212" width="336" height="25" rx="4" fill="#f0fdf4" stroke="#bbf7d0"/>
+    <text x="22" y="229" fill="#065f46" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">Fixes Week 4 16:04 Vertex Blur (Grade F → Gullstrand)</text>
+  </g>
+
+  <!-- SCENE 6 -->
+  <g transform="translate(808, 408)">
+    <rect width="364" height="252" rx="8" fill="#ffffff" stroke="#86efac" stroke-width="1.6"/>
+    <rect x="12" y="12" width="340" height="88" rx="6" fill="#f0fdf4"/>
+    <!-- Pocket protective sleeve -->
+    <rect x="108" y="32" width="148" height="52" rx="10" fill="#14213d" stroke="#0f766e" stroke-width="2"/>
+    <circle cx="154" cy="58" r="15" fill="none" stroke="#6ee7b7" stroke-width="2"/>
+    <circle cx="208" cy="58" r="15" fill="none" stroke="#6ee7b7" stroke-width="2"/>
+    <text x="182" y="25" text-anchor="middle" fill="#065f46" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700">2-SECOND CLIP-OUT CASE</text>
+
+    <text x="14" y="124" fill="#065f46" font-family="Georgia, serif" font-size="15" font-weight="700">Frame 06 · Off-Bike Pocket Transition</text>
+    <text x="14" y="145" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">Parking at work or college, rider unclips the optical</text>
+    <text x="14" y="162" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">carrier into a slim hard sleeve (protecting Rx optics</text>
+    <text x="14" y="179" fill="#243042" font-family="system-ui, sans-serif" font-size="11.2">from theft/heat) and dons everyday walking frames.</text>
+    <rect x="14" y="212" width="336" height="25" rx="4" fill="#f0fdf4" stroke="#bbf7d0"/>
+    <text x="22" y="229" fill="#065f46" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">Fixes Week 4 13:00 Off-Bike Critique (Grade D- → Solved)</text>
+  </g>
+</svg>

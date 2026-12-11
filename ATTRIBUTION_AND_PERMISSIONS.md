@@ -8,22 +8,27 @@
 
 ## Team 10 Role & Credit Attribution (`Integrated Optical Visor`)
 
-The technical project documented in this repository was engineered collaboratively during InventX 2026 at IIT Jammu by **Team 10** (`Mobility & Transport`), a three-member team consisting of:
+The technical invention documented in this repository was engineered collaboratively during InventX 2026 at IIT Jammu (`29 May – 10 July 2026`) by **Team 10** (`Mobility & Transport`), a three-member interdisciplinary team:
 
-- **Gurneet Kaur** (*GNA University*) — Primary user-research survey lead (*Rider Safety and Helmet Comfort Survey*, `N = 114`), collaborative industrial/CAD geometry & storytelling developer, Finale co-presenter, and co-inventor on Provisional Patent `202611112743`.
-- **Kushal Singh** (*Delhi Technological University*) — Collaborative mechanical design & CAD assembly contributor, pitch-script organizer, helmet wear-mechanics demonstrator, Finale co-presenter, and co-inventor on Provisional Patent `202611112743`.
-- **Soham Prabhakar Kadu** (*Sanjivani University*) — Author of this repository; optical vertex-distance & paraxial ray-transfer Python simulators (`src/optical-simulators/`), prior-art literature analysis, SLA optical resin inquiry lead, clinical ophthalmology field-check observer, Finale live booth demonstrator, and co-inventor on Provisional Patent `202611112743`.
+- **Gurneet Kaur** (*GNA University, Punjab*) — Primary user-research survey lead (*Rider Safety and Helmet Comfort Survey*, `N = 114`), collaborative industrial/CAD geometry & presentation storytelling developer, Finale co-presenter, and co-inventor on Indian Provisional Patent `202611112743`.
+- **Kushal Singh** (*Delhi Technological University, Delhi*) — Collaborative mechanical design & CAD assembly contributor, pitch-script organizer (`Script_InventX26`), SMK helmet wear-mechanics & `09 July` dusk motorcycle field-test demonstrator, Finale co-presenter, and co-inventor on Indian Provisional Patent `202611112743`.
+- **Soham Prabhakar Kadu** (*Sanjivani University, Maharashtra*) — Repository author; 5 Python Gullstrand ABCD optical & vertex-distance simulators (`src/optical-simulators/`), 17-patent & 7-paper prior-art synthesis, SLA optical resin inquiry lead, Jammu ophthalmology clinic trial-frame observer (`20 Jun`), field-test videographer & Finale live booth demonstrator, and co-inventor on Indian Provisional Patent `202611112743`.
 
-No work executed jointly by **Gurneet Kaur**, **Kushal Singh**, faculty mentors, or event staff is claimed here as solo work.
+No work executed jointly by **Gurneet Kaur**, **Kushal Singh**, faculty mentors, or programme staff is claimed here as solo work.
+
+---
+
+## Video & Media Consent and Redaction Governance
+
+1. **Co-Inventor Approval for Team 10 Demonstration Clips**: Explicit permission was confirmed by co-inventors **Gurneet Kaur** and **Kushal Singh** to publish lightweight visual demonstration clips (`cad-optical-carrier-render.mp4`, `pov-through-visor-campus-ride.mp4`, `kushal-helmet-wear-remove-demo.mp4`, `helmet-insert-closeup-09jul.mp4`, and `kushal-campus-walk-and-ride.mp4`) while keeping raw editable `.f3d`/`.f3z` CAD files, numbered patent drawings (`Figs. 1–4`), and legal claim language (`Claims 1–30`) strictly private.
+2. **Vehicle Privacy Redaction**: In `kushal-campus-walk-and-ride.mp4` (and its animated preview `kushal-field-test.gif`), the test motorcycle's registration plate is pixelated across every frame in which it enters the camera field of view (`frames 77–199` and `frames 279–370`), while raw unredacted `.MOV` files remain sealed offline.
+3. **Day-2 *Unnecessary Inventions* Icebreaker Skits (`01 June 2026`)**: Published as lightweight archival clips (`skit-neckflix.mp4`, `skit-unnecessary-invention-2.mp4`, `skit-standing-pillow.mp4`, `skit-unnecessary-invention-4.mp4`, `skit-uno-on-the-lawn.mp4`) with participant consent confirmed by the author to document InventX's collaborative orientation culture. Any participant wishing to update or remove a clip may open an issue via [`CONTRIBUTING.md`](./CONTRIBUTING.md) for immediate action.
+4. **Official External Social Reels & Press Coverage**: Official Instagram Reels (`@makerbhavan_india`, `@iit.jammu`), YouTube playlists, X threads, and national press reports (*Economic Times*, *PIB*, *Top News J&K*) are linked directly at their public URLs without redistributing institutional video files or logos.
 
 ---
 
 ## Licensing Scope
 
-1. **Software Code (`src/` and `docs/scripts/`)**: Released under the **MIT License** ([LICENSE](./LICENSE)), covering only the original Python optical simulation scripts, headless plotting utilities, Zoo KCL generic bracket study, and static website code authored by **Soham Prabhakar Kadu**.
-2. **Documentary Prose, Diagrams & Student Handbook (`docs/`, `README.md`)**: Shared for educational study and student preparation under **Creative Commons Attribution 4.0 International (CC BY 4.0)**, with attribution required to *Soham Prabhakar Kadu — InventX 2026 Student Documentary & Field Guide*.
-3. **Excluded Third-Party & Co-Owned Intellectual Property**:
-   - **Co-Owned Unpublished Patent Assets (`202611112743`)**: Detailed patent claim language, exact latching tolerances, shared Fusion 360 (`.f3d`/`.f3z`) assemblies, exploded IP CAD diagrams, and confidential filing documents are **withheld** from this repository to respect Indian Patent Office confidentiality and co-inventor rights.
-   - **Official Trademarks & Brand Assets**: No IIT Jammu or Maker Bhavan Foundation logos, official banners, certificates, or copyrighted event photographs are redistributed here.
-   - **Third-Party Research & Patents**: Existing commercial systems and published patents (`Pinlock B.V.`, `US7798635 B1`, etc.) are cited strictly by identifier for educational prior-art context and remain the property of their respective assignees.
-   - **Fellow Participants & Personal Privacy**: No private emails, phone numbers, residential addresses, unconsented third-party photographs/videos, or internal faculty evaluation sheets appear in this repository. Only publicly announced official 2026 award winners published on Maker Bhavan Foundation's public webpage are cited by name alongside Team 10's verified attribution.
+1. **Software Code (`src/`, `docs/scripts/`, `docs/styles/`)**: Released under the **MIT License** ([LICENSE](./LICENSE)), covering the original Python optical simulation scripts, unit tests, headless plotting utilities, generic Zoo KCL bracket study, and static website code authored by **Soham Prabhakar Kadu**.
+2. **Documentary Prose, Storyboards, Anonymized Datasets & Handbook (`docs/`, `data/`, `notebooks/`, `README.md`)**: Shared for educational study and student preparation under **Creative Commons Attribution 4.0 International (CC BY 4.0)** (*credit Soham Prabhakar Kadu — Team 10, InventX 2026*).
+3. **Withheld Intellectual Property & Private Records**: Unpublished Patent `202611112743` claims and CAD assemblies, private correspondence (`.eml`), academic transcripts, vendor quotations, and phone-number logs remain strictly excluded ([`docs/reference/SOURCE_TO_PUBLIC_MAPPING.md`](./docs/reference/SOURCE_TO_PUBLIC_MAPPING.md)).

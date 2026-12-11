@@ -15,12 +15,14 @@ Across Indian engineering colleges, traditional lab instruction is often *answer
 
 > *"Mentors guided us with questions and insights instead of direct answers. Initially it felt difficult, but later I understood why. Inventors are not expected to receive solutions; they are expected to discover them. That mindset is one of the greatest lessons I am taking back with me."*
 
-Key mentors and coordinators documented across our IIT Jammu journey (`[Archive Evidence]`):
-- **Prof. Navneet Kumar** (*Faculty Mentor & Socratic Guide, IIT Jammu*) — Connected in Week 1 (`5 June 2026`) and anchored our iterative discipline (*People → Proposal → Prototype → Product*).
+Key mentors, faculty coordinators, and visiting guest evaluators documented across our IIT Jammu journey (`[Archive Evidence]` & `[Official Public Info]`):
+- **Prof. Navneet Kumar** (*Faculty Coordinator & Socratic Mentor, IIT Jammu*) — Connected in Week 1 (`5 June 2026`), led IIT Jammu's 24/7 **Protospace Lab** ([official lab tour reel](https://www.instagram.com/reel/DKJfCAnuEnL/)), and anchored our iterative discipline (*People → Proposal → Prototype → Product*).
 - **Dr. Ankit Dubey** (*Associate Professor, Electrical Engineering, IIT Jammu*) — Guided technical milestones, assisted post-Finale campus formalities, and coordinated cohort provisional patent filings through Indian Patent Office submission (`20–21 Sep 2026`).
 - **Dr. Ankit Kathuria** (*Assistant Professor, Civil Engineering, IIT Jammu*) — Mentored problem framing and evaluation checkpoints; co-signed official IIT Jammu InventX recommendation records with Dr. Dubey.
+- **Dr. Yogesh M. Nimdeo & Mr. Kuldeep Kumar** (*IIT Jammu Programme Coordinators*) — Supported workshop fabrication logistics, evaluation sessions, and cohort execution alongside Dr. Dubey, Dr. Kathuria, and Prof. Kumar.
 - **Prof. Sujit Ghunage** (*Visiting Mentor, COEP Tech*) — Shared manufacturing and industrial product-design perspectives.
-- **Maker Bhavan Foundation Team (`Priyanka Manhas`, `Yogesh Chettiyar` & coordinators)** — Orchestrated residential operations, Pre/Mid/End-Program surveys, excursions, Finale booths, and post-program Tinkerers' Lab mobilization.
+- **External Guest Evaluation Panels (`Weeks 1–5`)** — Included patent scientists & IPR attorneys (**Ms. Sangeeta Nagar** of SSRANA, **Ms. Bhavik Patel**, **Ms. Heena Patel**), clinicians & healthcare engineers (**Dr. Uttam Singh Sambyal**, **Dr. Anees Jilani Malik**, **Mr. Sanjeev Kumar** of AIIMS Jammu), public-sector & industry leaders (**Mr. Shahid Saleem, JKAS**, **Mr. Ritvik Mahajan**), and InventX alumni (**Ms. Anneasa Manna**).
+- **Maker Bhavan Foundation Team (`Gautam Khanna`, `Priyanka Manhas`, `Yogesh Chettiyar` & coordinators)** — Orchestrated national selection (`1,000+` applications → `60` seats across IIT Jammu & IITGN), residential operations, excursions, Finale booths, and post-program Tinkerers' Lab mobilization.
 
 ---
 

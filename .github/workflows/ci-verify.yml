@@ -51,7 +51,7 @@ jobs:
                           cand = os.path.normpath(os.path.join(os.path.dirname(full), urllib.parse.unquote(t)))
                           if not os.path.exists(cand): broken.append((full, t))
                   if ext == ".html":
-                      for m in re.finditer(r'(?:src|href)=["\']([^"\'#]+)(?:#[^"\']*)?["\']', txt):
+                      for m in re.finditer(r'(?:src|href|poster)=["\']([^"\'#]+)(?:#[^"\']*)?["\']', txt):
                           t = m.group(1)
                           if t.startswith(("http://", "https://", "mailto:", "javascript:")): continue
                           cand = os.path.normpath(os.path.join(os.path.dirname(full), t))

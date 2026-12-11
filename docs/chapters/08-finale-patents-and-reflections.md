@@ -8,19 +8,29 @@
 
 After six weeks of rapid surveys, dead ends, `Grade F` pivots, math models, and dusk motorbike rides, all **10 IIT Jammu teams (`30 student inventors`)** presented live working prototypes at the **InventX 2026 Grand Finale Booths** (`[Archive Evidence]`).
 
-At Team 10's booth, **Gurneet Kaur**, **Kushal Singh**, and **Soham Kadu** walked jury members through the ergonomic rider pain data (`N = 114`), optical vertex-distance modeling, non-invasive internal mounting philosophy, and live black SMK helmet demonstration (`[Archive Evidence]`).
+At Team 10's booth, **Gurneet Kaur**, **Kushal Singh**, and **Soham Kadu** walked the seven-member **Grand Finale Jury** through our ergonomic rider pain data (`N = 114`), Gullstrand vertex-distance modeling, non-invasive internal mounting philosophy, and live black SMK helmet demonstration (`[Archive Evidence]` & `[Official IIT Jammu Finale Post]`):
 
-### Publicly Announced 2026 IIT Jammu Winners (`[Official MBF Public Info]`)
+- **Ms. Avny Lavasa, IAS** — *Secretary, Transport Department, Government of Jammu & Kashmir*
+- **Dr. Amartansh Dubey** — *Assistant Professor, Electrical Engineering, IIT Delhi*
+- **Mr. R. Subrahmanyam** — *Chief Executive Officer, Centre for Research in Schemes and Policies (CRISP), New Delhi*
+- **Dr. Nayanjyoti Goswami** — *Managing Director, Assam Innovation and Startup Foundation (AISF), Govt. of Assam*
+- **Mr. Gurasheesh Paul Singh Law** — *Founder, Zool Energy*
+- **Mr. Suresh Narasimha** — *CoCreator, CoCreate Ventures*
+- **Dr. Karthik Varada** — *Venture Capitalist, Beyond Next Ventures India*
 
-Every competitive cohort also celebrates teams whose execution stood out on Finale Day. As publicly announced by **Maker Bhavan Foundation** (`https://makerbhavanfoundation.org/programs/inventx/`):
+### Publicly Announced 2026 IIT Jammu Winners & Special Recognitions (`[Official Public Info]`)
+
+Every competitive cohort celebrates teams whose execution stood out on Finale Day. As publicly announced by **Maker Bhavan Foundation** (`https://makerbhavanfoundation.org/programs/inventx/`) and **IIT Jammu**:
 
 1. **1st Prize (`₹2,00,000`)**: **Urjit Bhavsar, Karishma Batra, Krutarth Patel** — *Syringe with a Retractable Needle*
 2. **2nd Prize (`₹1,00,000`)**: **Abhinav, Ujjwal, Priyanka** — *Anti Snag Zip System*
-3. **3rd Prize (`₹50,000`)**: **Saloni Morbale, Dev Vora, Jatin Saini** — *Sleep Compatible Jet Nebulizer*
-
-*(An additional `₹25,000` Motivational Award category was also presented at the 2026 Finale event.)*
+3. **3rd Prize (`₹50,000`)**: **Saloni Morbale, Dev Vora, Jatin Saini** — *Sleep Compatible / Position-Adaptive Jet Nebulizer*
+4. **I3C Motivational Awards**: *Team Venous Drainage Device* & *Team Compact Sputum Collector*
+5. **IIT Jammu Special Award**: *Team Passive Vehicle Interior Cooling*
 
 Team 10 did not finish among the cash prize podium spots — and that fact deserves to be told openly alongside the highlights (`[Personal Experience]`). Not winning a cash cheque on Finale afternoon did **not** erase six weeks of genuine invention, team trust, or intellectual property creation.
+
+![Six-Act Documentary Storyboard](../assets/diagrams/six-act-documentary-storyboard.svg)
 
 ---
 

@@ -33,6 +33,9 @@ Initiated and distributed by teammate **Gurneet Kaur** (`04 June – 02 July 202
 
 ![Empathy Map of Spectacle-Wearing Commuter](../assets/diagrams/empathy-map-spectacle-rider.svg)
 
+![Commuter User-Experience Storyboard](../assets/diagrams/rider-experience-ux-storyboard.svg)
+*Mapping the commuter's complete 60-second on-bike and off-bike sequence (Frames 01–06) ensures off-bike pocket stowage (Frame 06) receives the same engineering rigor as optical alignment (Frame 05).*
+
 ---
 
 ## 3. Clinical Ophthalmology Field Visit in Jammu (`Saturday, 20 June 2026`)
