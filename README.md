@@ -36,7 +36,7 @@ This repo is the honest record of those six weeks: the story, the videos, the st
 | | Home institution | What they drove |
 |---|---|---|
 | **Gurneet Kaur** | GNA University, Punjab | Led the rider survey (114 responses), industrial design and the visual story; co-presented the finale |
-| **Kushal Singh** | Delhi Technological University | Mechanical CAD, the pitch script, the helmet-and-glasses fit demo and the `09 Jul` dusk KTM test runs; co-presented the finale |
+| **[Kushal Singh](https://github.com/KushallSinghh)** | Delhi Technological University | Mechanical CAD, the pitch script, the helmet-and-glasses fit demo and the `09 Jul` dusk KTM test runs; co-presented the finale |
 | **Soham Kadu** (me) | Sanjivani University, Maharashtra | The Python optics simulators, prior-art review (`17` patents & `7` papers read), the eye-clinic trial-frame check, filming the road tests, and leading the finale booth demo |
 
 All three of us are equal co-inventors on application **202611112743**.
